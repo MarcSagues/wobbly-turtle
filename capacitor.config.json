@@ -1,0 +1,11 @@
+{
+  "appId": "com.marcsagues.wobblyturtle",
+  "appName": "Wobbly Turtle",
+  "webDir": "www",
+  "backgroundColor": "#5430b8",
+  "ios": { "contentInset": "never", "scrollEnabled": false },
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": false, "backgroundColor": "#5430b8", "showSpinner": false },
+    "LocalNotifications": { "presentationOptions": [] }
+  }
+}

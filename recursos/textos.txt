@@ -1,0 +1,432 @@
+Oveja|Sheep|Ovella|Mouton|Schaf|Pecora|Ovelha|Schaap|Koyun|ヒツジ|양|绵羊
+Se va con el grupo más grande|Joins the biggest group|Se'n va amb el grup més gran|Rejoint le plus grand groupe|Läuft zur größten Gruppe|Va dal gruppo più numeroso|Junta-se ao maior grupo|Gaat naar de grootste groep|En kalabalık gruba katılır|一番大きな群れに行く|가장 큰 무리로 가요|会走向最大的群体
+Elefante|Elephant|Elefant|Éléphant|Elefant|Elefante|Elefante|Olifant|Fil|ゾウ|코끼리|大象
+Pesa muchísimo y huye de los ratones|Super heavy and runs from mice|Pesa moltíssim i fuig dels ratolins|Très lourd, il fuit les souris|Sehr schwer, flieht vor Mäusen|Pesantissimo, scappa dai topi|Pesa muito e foge dos ratos|Loodzwaar en bang voor muizen|Çok ağırdır, farelerden kaçar|とても重く、ネズミから逃げる|아주 무겁고 쥐를 피해요|非常重，见到老鼠就跑
+Pingüino|Penguin|Pingüí|Pingouin|Pinguin|Pinguino|Pinguim|Pinguïn|Penguen|ペンギン|펭귄|企鹅
+Resbala hacia el lado que baja|Slides toward the low side|Rellisca cap al costat que baixa|Glisse vers le côté bas|Rutscht zur tiefen Seite|Scivola verso il lato basso|Escorrega para o lado baixo|Glijdt naar de lage kant|Alçalan tarafa kayar|低い側へすべる|낮은 쪽으로 미끄러져요|滑向较低的一侧
+Cabra|Goat|Cabra|Chèvre|Ziege|Capra|Cabra|Geit|Keçi|ヤギ|염소|山羊
+Trepa hacia el lado más alto|Climbs to the high side|S'enfila cap al costat més alt|Grimpe vers le côté haut|Klettert zur hohen Seite|Si arrampica sul lato alto|Sobe para o lado mais alto|Klimt naar de hoge kant|Yüksek tarafa tırmanır|高い側へ登る|높은 쪽으로 올라가요|爬向较高的一侧
+Ratón|Mouse|Ratolí|Souris|Maus|Topo|Rato|Muis|Fare|ネズミ|쥐|老鼠
+No pesa nada, pero asusta al elefante|Weighs nothing, but scares elephants|No pesa gens, però espanta l'elefant|Ne pèse rien mais effraie l'éléphant|Wiegt nichts, erschreckt aber Elefanten|Non pesa nulla, ma spaventa l'elefante|Não pesa nada, mas assusta o elefante|Weegt niets, maar laat olifanten schrikken|Hafiftir ama filleri korkutur|軽いけどゾウを怖がらせる|가볍지만 코끼리를 겁줘요|很轻，但会吓跑大象
+Canguro|Kangaroo|Cangur|Kangourou|Känguru|Canguro|Canguru|Kangoeroe|Kanguru|カンガルー|캥거루|袋鼠
+Si alguien cae a su lado, salta al otro extremo|Leaps across if someone lands nearby|Si algú cau al costat, salta a l'altra punta|Saute à l'opposé si on tombe près de lui|Springt weit weg, wenn jemand neben ihm landet|Se qualcuno cade vicino, salta dall'altra parte|Se alguém cai ao lado, salta para longe|Springt naar de overkant als iemand naast hem landt|Yanına biri düşerse karşıya zıplar|近くに誰か落ちると反対側へ跳ぶ|옆에 누가 떨어지면 반대쪽으로 뛰어요|旁边有动物落下就跳到对面
+Cerdo|Pig|Porc|Cochon|Schwein|Maiale|Porco|Varken|Domuz|ブタ|돼지|小猪
+Camina siempre hacia el centro|Always walks to the center|Camina sempre cap al centre|Va toujours vers le centre|Läuft immer zur Mitte|Cammina sempre verso il centro|Anda sempre para o centro|Loopt altijd naar het midden|Hep merkeze yürür|いつも中央へ歩く|항상 가운데로 가요|总是走向中心
+Oso|Bear|Ós|Ours|Bär|Orso|Urso|Beer|Ayı|クマ|곰|熊
+Abraza: los que toca no se mueven|Hugs: those it touches stay put|Abraça: els que toca no es mouen|Câlin : ceux qu'il touche ne bougent plus|Umarmt: Wen er berührt, der bleibt stehen|Abbraccia: chi tocca non si muove|Abraça: quem ele toca não se mexe|Knuffelt: wie hij raakt, blijft staan|Sarılır: dokundukları kıpırdamaz|ハグ：触れた動物は動かない|포옹: 닿은 동물은 안 움직여요|拥抱：碰到的动物不会动
+León|Lion|Lleó|Lion|Löwe|Leone|Leão|Leeuw|Aslan|ライオン|사자|狮子
+Ahuyenta a los que tiene cerca|Scares away anyone nearby|Espanta els que té a prop|Fait fuir ses voisins|Verscheucht alle in der Nähe|Fa scappare chi è vicino|Afugenta quem está perto|Jaagt iedereen in de buurt weg|Yakındakileri kaçırır|近くの動物を追い払う|가까운 동물을 쫓아내요|吓跑附近的动物
+Cangrejo|Crab|Cranc|Crabe|Krabbe|Granchio|Caranguejo|Krab|Yengeç|カニ|게|螃蟹
+Anda de lado, sin subir ni bajar|Walks sideways, never up or down|Camina de costat, sense pujar ni baixar|Marche de côté, sans monter ni descendre|Läuft seitwärts, nie auf oder ab|Cammina di lato, senza salire né scendere|Anda de lado, sem subir nem descer|Loopt zijwaarts, nooit omhoog of omlaag|Yan yürür, inip çıkmaz|横に歩き、上り下りしない|옆으로만 걸어요|横着走，不上也不下
+Flamenco|Flamingo|Flamenc|Flamant|Flamingo|Fenicottero|Flamingo|Flamingo|Flamingo|フラミンゴ|플라밍고|火烈鸟
+Busca sitio lejos de los demás|Looks for a spot away from others|Busca lloc lluny dels altres|Cherche une place loin des autres|Sucht Platz weit weg von anderen|Cerca posto lontano dagli altri|Procura lugar longe dos outros|Zoekt een plek ver van de rest|Diğerlerinden uzak bir yer arar|みんなから離れた場所を探す|다른 동물과 떨어지려 해요|喜欢远离其他动物
+Hipopótamo|Hippo|Hipopòtam|Hippo|Nilpferd|Ippopotamo|Hipopótamo|Nijlpaard|Su aygırı|カバ|하마|河马
+Al caer empuja a los que tiene cerca|Pushes neighbors when it lands|En caure empeny els que té a prop|Pousse ses voisins en tombant|Schubst beim Landen alle weg|Cadendo spinge chi è vicino|Ao cair empurra quem está perto|Duwt buren weg bij het landen|Düşünce yakındakileri iter|着地すると近くを押しのける|떨어지며 주변을 밀어내요|落下时推开附近的动物
+Gallina|Hen|Gallina|Poule|Henne|Gallina|Galinha|Kip|Tavuk|ニワトリ|암탉|母鸡
+Pone una moneda por cada turno a bordo|Lays a coin every turn on board|Pon una moneda per cada torn a bord|Pond une pièce par tour à bord|Legt jede Runde an Bord eine Münze|Depone una moneta a ogni turno a bordo|Põe uma moeda por turno a bordo|Legt elke beurt aan boord een munt|Her turda bir para yumurtlar|乗っている間、毎ターン1コイン産む|탑승 중 매 턴 코인을 낳아요|在船上每回合下一枚金币
+Camaleón|Chameleon|Camaleó|Caméléon|Chamäleon|Camaleonte|Camaleão|Kameleon|Bukalemun|カメレオン|카멜레온|变色龙
+Vale como cualquier animal en un trío|Counts as any animal in a trio|Val com qualsevol animal en un trio|Remplace n'importe quel animal d'un trio|Zählt im Trio als jedes Tier|Vale come qualsiasi animale in un trio|Vale por qualquer animal num trio|Telt als elk dier in een trio|Üçlüde her hayvanın yerine geçer|トリオでどの動物の代わりにもなる|트리오에서 어떤 동물로도 쳐요|三连中可当任何动物
+Vigía|Lookout|Vigia|Vigie|Ausguck|Vedetta|Vigia|Uitkijk|Gözcü|見張り|망보기|瞭望员
+Ves qué animal viene después|See which animal comes next|Veus quin animal ve després|Voyez l'animal suivant|Zeigt das nächste Tier|Vedi quale animale arriva dopo|Vê que animal vem a seguir|Zie welk dier hierna komt|Sıradaki hayvanı gör|次に来る動物が見える|다음 동물을 볼 수 있어요|能看到下一只动物
+Ves los dos animales que vienen|See the next two animals|Veus els dos animals que venen|Voyez les deux animaux suivants|Zeigt die nächsten zwei Tiere|Vedi i prossimi due animali|Vê os dois próximos animais|Zie de volgende twee dieren|Sıradaki iki hayvanı gör|次の2匹が見える|다음 두 마리를 볼 수 있어요|能看到接下来两只动物
+Caparazón curtido|Seasoned shell|Closca curtida|Carapace tannée|Gegerbter Panzer|Guscio temprato|Carapaça curtida|Gehard schild|Sağlam kabuk|鍛えた甲羅|단련된 등딱지|老练龟壳
+Aguanta un # % más de peso|Holds #% more weight|Aguanta un # % més de pes|Supporte # % de poids en plus|Trägt # % mehr Gewicht|Regge il #% di peso in più|Aguenta mais #% de peso|Draagt #% meer gewicht|%# daha fazla ağırlık taşır|耐えられる重さ+#%|버티는 무게 #% 증가|承重增加#%
+Hucha|Piggy bank|Guardiola|Tirelire|Sparschwein|Salvadanaio|Mealheiro|Spaarpot|Kumbara|貯金箱|저금통|存钱罐
+Ganas un # % más de monedas|Earn #% more coins|Guanyes un # % més de monedes|Gagnez # % de pièces en plus|# % mehr Münzen|Guadagni il #% di monete in più|Ganha mais #% de moedas|Verdien #% meer munten|%# daha fazla para kazan|コイン獲得+#%|코인 #% 추가 획득|多获得#%金币
+Imán de oro|Gold magnet|Imant d'or|Aimant à or|Goldmagnet|Calamita d'oro|Íman de ouro|Goudmagneet|Altın mıknatısı|金のマグネット|황금 자석|黄金磁铁
+Salen un # % más de animales dorados|#% more golden animals|Surten un # % més d'animals daurats|# % d'animaux dorés en plus|# % mehr goldene Tiere|#% di animali dorati in più|Mais #% de animais dourados|#% meer gouden dieren|%# daha fazla altın hayvan|金の動物の出現+#%|황금 동물 #% 증가|金色动物增加#%
+Buen mercader|Good merchant|Bon mercader|Bon marchand|Guter Händler|Buon mercante|Bom mercador|Goede koopman|İyi tüccar|やり手商人|노련한 상인|精明商人
+Eliges entre cuatro mejoras en cada puerto|Choose from four upgrades at each port|Tries entre quatre millores a cada port|Quatre améliorations au choix à chaque port|Wähle in jedem Hafen aus vier Upgrades|Scegli tra quattro potenziamenti in ogni porto|Escolhe entre quatro melhorias em cada porto|Kies uit vier upgrades in elke haven|Her limanda dört geliştirmeden seç|港で4つの強化から選べる|항구마다 강화 4개 중 선택|每个港口可从四个强化中选择
+Tortuga veterana|Veteran turtle|Tortuga veterana|Tortue vétérane|Erfahrene Schildkröte|Tartaruga veterana|Tartaruga veterana|Ervaren schildpad|Kıdemli kaplumbağa|ベテランのカメ|베테랑 거북|老将海龟
+Eliges una mejora antes de zarpar|Pick an upgrade before setting sail|Tries una millora abans de salpar|Une amélioration avant de partir|Wähle vor der Abfahrt ein Upgrade|Scegli un potenziamento prima di partire|Escolhe uma melhoria antes de zarpar|Kies een upgrade voor vertrek|Yola çıkmadan bir geliştirme seç|出航前に強化を1つ選ぶ|출항 전에 강화 하나 선택|出航前选择一个强化
+Playa|Beach|Platja|Plage|Strand|Spiaggia|Praia|Strand|Kumsal|ビーチ|해변|海滩
+Mar en calma|Calm sea|Mar en calma|Mer calme|Ruhige See|Mare calmo|Mar calmo|Kalme zee|Sakin deniz|おだやかな海|잔잔한 바다|风平浪静
+Mar helado|Frozen sea|Mar gelat|Mer gelée|Eismeer|Mare ghiacciato|Mar gelado|IJszee|Buz denizi|氷の海|얼음 바다|冰海
+Todos patinan un poco|Everyone slides a little|Tots patinen una mica|Tout le monde glisse un peu|Alle rutschen ein bisschen|Tutti scivolano un po'|Todos escorregam um pouco|Iedereen glijdt een beetje|Herkes biraz kayar|みんな少しすべる|모두 조금씩 미끄러져요|大家都会滑一点
+Selva|Jungle|Selva|Jungle|Dschungel|Giungla|Selva|Jungle|Orman|ジャングル|정글|丛林
+Calma antes de lo que venga|Calm before what's coming|Calma abans del que vingui|Le calme avant la suite|Ruhe vor dem, was kommt|Calma prima di ciò che arriva|Calma antes do que aí vem|Rust voor wat komen gaat|Fırtına öncesi sessizlik|嵐の前の静けさ|폭풍 전의 고요|暴风雨前的宁静
+Tormenta|Storm|Tempesta|Tempête|Sturm|Tempesta|Tempestade|Storm|Fırtına|嵐|폭풍|风暴
+El viento empuja, y cambia cada turno|Wind pushes and changes every turn|El vent empeny i canvia cada torn|Le vent pousse et change à chaque tour|Wind schiebt und dreht jede Runde|Il vento spinge e cambia ogni turno|O vento empurra e muda a cada turno|Wind duwt en draait elke beurt|Rüzgâr iter, her tur değişir|風が押し、毎ターン変わる|바람이 밀고 매 턴 바뀌어요|风会推动，每回合变向
+Arrecife|Reef|Escull|Récif|Riff|Barriera|Recife|Rif|Resif|サンゴ礁|산호초|珊瑚礁
+La marea empuja a un lado y luego al otro|The tide pushes one way, then the other|La marea empeny cap a un costat i després cap a l'altre|La marée pousse d'un côté puis de l'autre|Die Flut schiebt mal links, mal rechts|La marea spinge da un lato e poi dall'altro|A maré empurra para um lado e depois para o outro|Het tij duwt heen en weer|Gelgit bir yana, sonra öbür yana iter|潮が左右交互に押す|조류가 번갈아 밀어요|潮水左右交替推动
+Manglar|Mangrove|Manglar|Mangrove|Mangroven|Mangrovie|Mangal|Mangrove|Mangrov|マングローブ|맹그로브|红树林
+El barro frena: todos se mueven la mitad|Mud slows everyone to half|El fang frena: tots es mouen la meitat|La boue freine : tous bougent moitié moins|Schlamm bremst: alle halb so schnell|Il fango frena: tutti si muovono la metà|A lama trava: todos andam metade|Modder remt: iedereen beweegt half|Çamur yavaşlatır: herkes yarım hareket eder|泥で動きが半分になる|진흙 때문에 절반만 움직여요|泥泞减速：移动减半
+Noche|Night|Nit|Nuit|Nacht|Notte|Noite|Nacht|Gece|夜|밤|黑夜
+Está oscuro: no se ven flechas ni marcas|It's dark: no arrows or marks|És fosc: no es veuen fletxes ni marques|Il fait noir : ni flèches ni repères|Dunkel: keine Pfeile, keine Marken|È buio: niente frecce né segni|Está escuro: sem setas nem marcas|Donker: geen pijlen of markeringen|Karanlık: ok ve işaret yok|暗くて矢印も印も見えない|어두워서 화살표와 표시가 없어요|太暗了：看不到箭头和标记
+Volcán|Volcano|Volcà|Volcan|Vulkan|Vulcano|Vulcão|Vulkaan|Yanardağ|火山|화산|火山
+Cada tres turnos tiembla y todos se mueven|Every three turns it shakes and all move|Cada tres torns tremola i tots es mouen|Tous les trois tours, ça tremble et tout bouge|Alle drei Runden bebt es und alle rutschen|Ogni tre turni trema e tutti si muovono|A cada três turnos treme e todos se mexem|Elke drie beurten beeft het en beweegt iedereen|Üç turda bir sarsılır, herkes kayar|3ターンごとに揺れて全員動く|세 턴마다 흔들려 모두 움직여요|每三回合震动一次，大家都会移动
+Todo es hielo|All ice|Tot és gel|Tout est glace|Alles Eis|Tutto ghiaccio|Tudo é gelo|Alles is ijs|Her yer buz|一面の氷|온통 얼음|全是冰
+Todos patinan en todo el viaje.|Everyone slides the whole trip.|Tots patinen durant tot el viatge.|Tout le monde glisse pendant tout le voyage.|Alle rutschen die ganze Reise.|Tutti scivolano per tutto il viaggio.|Todos escorregam a viagem toda.|Iedereen glijdt de hele reis.|Yolculuk boyunca herkes kayar.|旅の間ずっとみんなすべる。|여행 내내 모두 미끄러져요.|全程大家都会滑。
+Fiebre del oro|Gold rush|Febre de l'or|Ruée vers l'or|Goldrausch|Febbre dell'oro|Febre do ouro|Goudkoorts|Altına hücum|ゴールドラッシュ|골드러시|淘金热
+Todos los animales son dorados.|Every animal is golden.|Tots els animals són daurats.|Tous les animaux sont dorés.|Alle Tiere sind golden.|Tutti gli animali sono dorati.|Todos os animais são dourados.|Alle dieren zijn van goud.|Bütün hayvanlar altın.|動物がすべて金色。|모든 동물이 황금이에요.|所有动物都是金色的。
+Temporal|Gale|Temporal|Gros temps|Unwetter|Burrasca|Temporal|Noodweer|Bora|大しけ|강풍|狂风
+Hay tormenta y viento desde el principio.|Storm and wind from the start.|Hi ha tempesta i vent des del principi.|Tempête et vent dès le début.|Sturm und Wind von Anfang an.|Tempesta e vento fin dall'inizio.|Tempestade e vento desde o início.|Storm en wind vanaf het begin.|Baştan itibaren fırtına ve rüzgâr.|最初から嵐と風。|처음부터 폭풍과 바람이에요.|一开始就有风暴和大风。
+Día de granja|Farm day|Dia de granja|Jour de ferme|Bauernhoftag|Giorno in fattoria|Dia na quinta|Boerderijdag|Çiftlik günü|牧場の日|농장의 날|农场日
+Solo ovejas, cerdos, gallinas, cabras y elefantes.|Only sheep, pigs, hens, goats and elephants.|Només ovelles, porcs, gallines, cabres i elefants.|Que des moutons, cochons, poules, chèvres et éléphants.|Nur Schafe, Schweine, Hennen, Ziegen und Elefanten.|Solo pecore, maiali, galline, capre ed elefanti.|Só ovelhas, porcos, galinhas, cabras e elefantes.|Alleen schapen, varkens, kippen, geiten en olifanten.|Yalnızca koyun, domuz, tavuk, keçi ve fil.|ヒツジ、ブタ、ニワトリ、ヤギ、ゾウだけ。|양, 돼지, 암탉, 염소, 코끼리만 나와요.|只有绵羊、小猪、母鸡、山羊和大象。
+A ojo|By eye|A ull|À l'œil|Nach Gefühl|A occhio|A olho|Op het oog|Göz kararı|目分量|눈대중|凭感觉
+Sin flechas, sin marcas y sin nivel.|No arrows, no marks, no level.|Sense fletxes, sense marques i sense nivell.|Ni flèches, ni repères, ni niveau.|Keine Pfeile, keine Marken, keine Anzeige.|Niente frecce, segni o livella.|Sem setas, sem marcas e sem nível.|Geen pijlen, markeringen of waterpas.|Ok yok, işaret yok, terazi yok.|矢印も印も水平計もなし。|화살표도 표시도 수평계도 없어요.|没有箭头、标记和水平仪。
+Ley de la selva|Law of the jungle|Llei de la selva|Loi de la jungle|Gesetz des Dschungels|Legge della giungla|Lei da selva|Wet van de jungle|Orman kanunu|弱肉強食|정글의 법칙|丛林法则
+Leones, osos, hipopótamos y compañía.|Lions, bears, hippos and friends.|Lleons, óssos, hipopòtams i companyia.|Lions, ours, hippos et compagnie.|Löwen, Bären, Nilpferde und Co.|Leoni, orsi, ippopotami e compagnia.|Leões, ursos, hipopótamos e companhia.|Leeuwen, beren, nijlpaarden en co.|Aslanlar, ayılar, su aygırları ve tayfası.|ライオン、クマ、カバなど。|사자, 곰, 하마와 친구들.|狮子、熊、河马等等。
+Tortuga cansada|Tired turtle|Tortuga cansada|Tortue fatiguée|Müde Schildkröte|Tartaruga stanca|Tartaruga cansada|Moe schildpad|Yorgun kaplumbağa|疲れたカメ|지친 거북|疲惫的海龟
+Aguanta un # % menos, pero los puntos valen doble.|Holds #% less, but points count double.|Aguanta un # % menys, però els punts valen el doble.|Supporte # % de moins, mais points doublés.|Trägt # % weniger, dafür doppelte Punkte.|Regge il #% in meno, ma i punti valgono doppio.|Aguenta menos #%, mas os pontos valem a dobrar.|Draagt #% minder, maar punten tellen dubbel.|%# daha az taşır ama puanlar iki kat.|耐久-#%、でも得点は2倍。|#% 덜 버티지만 점수는 두 배.|承重减少#%，但得分翻倍。
+Elefantes y ratones|Elephants and mice|Elefants i ratolins|Éléphants et souris|Elefanten und Mäuse|Elefanti e topi|Elefantes e ratos|Olifanten en muizen|Filler ve fareler|ゾウとネズミ|코끼리와 쥐|大象与老鼠
+Nadie más a bordo. Suerte.|No one else on board. Good luck.|Ningú més a bord. Sort.|Personne d'autre à bord. Bonne chance.|Sonst niemand an Bord. Viel Glück.|Nessun altro a bordo. Buona fortuna.|Mais ninguém a bordo. Boa sorte.|Verder niemand aan boord. Succes.|Başka kimse yok. Bol şans.|ほかには誰もいない。幸運を。|다른 동물은 없어요. 행운을!|没有别的动物。祝你好运。
+Locura de saltos|Jump madness|Bogeria de salts|Folie de sauts|Sprungwahnsinn|Salti pazzi|Loucura de saltos|Springgekte|Zıplama çılgınlığı|ジャンプ大騒ぎ|점프 대소동|疯狂跳跃
+Canguros por todas partes.|Kangaroos everywhere.|Cangurs per tot arreu.|Des kangourous partout.|Überall Kängurus.|Canguri ovunque.|Cangurus por todo o lado.|Overal kangoeroes.|Her yerde kangurular.|カンガルーだらけ。|사방이 캥거루예요.|到处都是袋鼠。
+Caparazón firme|Firm shell|Closca ferma|Carapace solide|Fester Panzer|Guscio saldo|Carapaça firme|Stevig schild|Sert kabuk|頑丈な甲羅|튼튼한 등딱지|坚固龟壳
+Ancla|Anchor|Àncora|Ancre|Anker|Ancora|Âncora|Anker|Çapa|いかり|닻|船锚
+Te salva de un vuelco|Saves you from one capsize|Et salva d'una bolcada|Vous sauve d'un naufrage|Rettet dich vor einem Kentern|Ti salva da un ribaltamento|Salva-te de uma viragem|Redt je van één keer kapseizen|Bir devrilmeden kurtarır|転覆を1回防ぐ|한 번 뒤집힘을 막아줘요|抵挡一次翻覆
+Imán de tríos|Trio magnet|Imant de trios|Aimant à trios|Trio-Magnet|Calamita per trii|Íman de trios|Triomagneet|Üçlü mıknatısı|トリオ磁石|트리오 자석|三连磁铁
+Los tríos se forman desde más lejos|Trios form from farther away|Els trios es formen de més lluny|Les trios se forment de plus loin|Trios klappen aus größerer Entfernung|I trii si formano da più lontano|Os trios formam-se de mais longe|Trio's vormen zich van verder|Üçlüler daha uzaktan oluşur|離れていてもトリオになる|더 멀리서도 트리오가 돼요|更远也能组成三连
+Crampones|Crampons|Grampons|Crampons|Steigeisen|Ramponi|Crampons|Stijgijzers|Krampon|アイゼン|아이젠|冰爪
+Pingüinos y hielo resbalan la mitad|Penguins and ice slide half as much|Pingüins i gel rellisquen la meitat|Pingouins et glace glissent moitié moins|Pinguine und Eis rutschen halb so weit|Pinguini e ghiaccio scivolano la metà|Pinguins e gelo escorregam metade|Pinguïns en ijs glijden half zo ver|Penguenler ve buz yarı yarıya kayar|ペンギンと氷のすべりが半分|펭귄과 얼음 미끄러짐 절반|企鹅和冰面滑动减半
+Ratones amigos|Friendly mice|Ratolins amics|Souris amies|Freundliche Mäuse|Topi amici|Ratos amigos|Vriendelijke muizen|Dost fareler|仲良しネズミ|친한 쥐|友好的老鼠
+Los elefantes ya no les tienen miedo|Elephants no longer fear them|Els elefants ja no els tenen por|Les éléphants n'en ont plus peur|Elefanten fürchten sie nicht mehr|Gli elefanti non li temono più|Os elefantes já não têm medo deles|Olifanten zijn er niet meer bang voor|Filler artık onlardan korkmaz|ゾウが怖がらなくなる|코끼리가 더는 무서워하지 않아요|大象不再害怕它们
+Botín doble|Double loot|Botí doble|Butin double|Doppelte Beute|Bottino doppio|Saque a dobrar|Dubbele buit|Çifte ganimet|お宝2倍|두 배 보물|双倍战利品
+Ganas el doble de monedas|Earn double coins|Guanyes el doble de monedes|Gagnez deux fois plus de pièces|Doppelt so viele Münzen|Guadagni il doppio delle monete|Ganha o dobro das moedas|Verdien dubbel zoveel munten|İki kat para kazan|コインが2倍|코인을 두 배로 얻어요|获得双倍金币
+Atajo|Shortcut|Drecera|Raccourci|Abkürzung|Scorciatoia|Atalho|Kortere weg|Kestirme|近道|지름길|捷径
+Cada tramo es # animales más corto|Each leg is # animals shorter|Cada tram és # animals més curt|Chaque étape compte # animaux de moins|Jede Etappe ist # Tiere kürzer|Ogni tappa è più corta di # animali|Cada etapa tem menos # animais|Elke etappe is # dieren korter|Her etap # hayvan daha kısa|各区間が#匹分短くなる|구간마다 #마리 짧아져요|每段航程少#只动物
+Polvo de oro|Gold dust|Pols d'or|Poudre d'or|Goldstaub|Polvere d'oro|Pó de ouro|Goudstof|Altın tozu|金の粉|황금 가루|金粉
+Salen muchos más animales dorados|Many more golden animals|Surten molts més animals daurats|Beaucoup plus d'animaux dorés|Viel mehr goldene Tiere|Molti più animali dorati|Muitos mais animais dourados|Veel meer gouden dieren|Çok daha fazla altın hayvan|金の動物がたくさん出る|황금 동물이 훨씬 많이 나와요|更多金色动物出现
+Quilla pesada|Heavy keel|Quilla pesada|Quille lourde|Schwerer Kiel|Chiglia pesante|Quilha pesada|Zware kiel|Ağır omurga|重い竜骨|무거운 용골|沉重龙骨
+La isla se mece más despacio y sin rebotes|The island sways slower, no bouncing|L'illa es gronxa més a poc a poc i sense rebots|L'île tangue plus lentement, sans rebond|Die Insel schaukelt langsamer, ohne Nachfedern|L'isola oscilla più piano, senza rimbalzi|A ilha balança mais devagar e sem ressaltos|Het eiland schommelt trager, zonder stuiteren|Ada daha yavaş sallanır, sekmez|揺れがゆっくりになり跳ねない|섬이 천천히, 튕김 없이 흔들려요|岛屿摇晃更慢，不会反弹
+Cesta doble|Double basket|Cistella doble|Panier double|Doppelkorb|Cesto doppio|Cesto duplo|Dubbele mand|Çift sepet|2倍かご|두 배 바구니|双层篮子
+Puedes guardar o cambiar dos veces por turno|Store or swap twice per turn|Pots desar o canviar dos cops per torn|Gardez ou échangez deux fois par tour|Zweimal pro Runde aufheben oder tauschen|Conserva o cambia due volte per turno|Guarda ou troca duas vezes por turno|Bewaar of wissel twee keer per beurt|Turda iki kez sakla veya değiştir|1ターンに2回キープ・交換できる|턴마다 두 번 보관하거나 교체|每回合可存放或交换两次
+Dieta sana|Healthy diet|Dieta sana|Régime sain|Gesunde Kost|Dieta sana|Dieta saudável|Gezond dieet|Sağlıklı beslenme|ヘルシー食|건강 식단|健康饮食
+Los elefantes pesan un # % menos|Elephants weigh #% less|Els elefants pesen un # % menys|Les éléphants pèsent # % de moins|Elefanten wiegen # % weniger|Gli elefanti pesano il #% in meno|Os elefantes pesam menos #%|Olifanten wegen #% minder|Filler %# daha hafif|ゾウの重さ-#%|코끼리 무게 #% 감소|大象体重减少#%
+Paraguas|Umbrella|Paraigua|Parapluie|Regenschirm|Ombrello|Guarda-chuva|Paraplu|Şemsiye|かさ|우산|雨伞
+El viento empuja la mitad|Wind pushes half as much|El vent empeny la meitat|Le vent pousse moitié moins|Wind schiebt nur halb so stark|Il vento spinge la metà|O vento empurra metade|De wind duwt half zo hard|Rüzgâr yarı yarıya iter|風の力が半分|바람이 절반만 밀어요|风力减半
+Catalejo|Spyglass|Ullera de llarga vista|Longue-vue|Fernrohr|Cannocchiale|Luneta|Verrekijker|Dürbün|望遠鏡|망원경|望远镜
+Ves un animal más de los que vienen|See one more upcoming animal|Veus un animal més dels que venen|Voyez un animal de plus à venir|Zeigt ein kommendes Tier mehr|Vedi un animale in più tra quelli in arrivo|Vê mais um dos próximos animais|Zie één volgend dier extra|Gelecek hayvanlardan birini daha gör|次の動物がもう1匹見える|다음 동물을 하나 더 볼 수 있어요|多看到一只后续动物
+En racha|On a roll|En ratxa|En forme|Lauf|In serie|Em série|Op dreef|Seride|絶好調|연속 기세|连胜势头
+El multiplicador sube cada # sueltas perfectas|Multiplier grows every # perfect drops|El multiplicador puja cada # deixades perfectes|Le multiplicateur monte tous les # lâchers parfaits|Multiplikator steigt alle # perfekten Abwürfe|Il moltiplicatore sale ogni # lanci perfetti|O multiplicador sobe a cada # largadas perfeitas|Vermenigvuldiger stijgt elke # perfecte worpen|Çarpan her # kusursuz bırakışta artar|完璧#回ごとに倍率アップ|완벽 #번마다 배수 증가|每#次完美投放提升倍数
+Nervios de acero|Nerves of steel|Nervis d'acer|Nerfs d'acier|Nerven aus Stahl|Nervi d'acciaio|Nervos de aço|Stalen zenuwen|Çelik gibi sinir|鋼の心臓|강철 멘탈|钢铁意志
+Salvarte por los pelos da # puntos y # monedas más|Close calls give # points and # coins more|Salvar-te pels pèls dona # punts i # monedes més|S'en sortir de justesse : +# points et +# pièces|Knapp gerettet: # Punkte und # Münzen extra|Salvarsi per un pelo dà # punti e # monete in più|Salvar-te por um triz dá mais # pontos e # moedas|Net op tijd gered: # punten en # munten extra|Kıl payı kurtuluş +# puan ve +# para verir|間一髪で#点と#コイン追加|아슬아슬하면 #점과 코인 #개 추가|惊险脱险额外得#分和#金币
+Amor de elefante|Elephant love|Amor d'elefant|Amour d'éléphant|Elefantenliebe|Amore di elefante|Amor de elefante|Olifantenliefde|Fil aşkı|ゾウの愛|코끼리의 사랑|大象之恋
+Dos elefantes juntos ya se van volando|Two elephants together fly away|Dos elefants junts ja se'n van volant|Deux éléphants ensemble s'envolent|Schon zwei Elefanten zusammen fliegen davon|Due elefanti insieme volano già via|Dois elefantes juntos já saem a voar|Twee olifanten samen vliegen al weg|İki fil yan yana gelince uçar gider|ゾウ2頭がそろうと飛んでいく|코끼리 둘만 모여도 날아가요|两只大象在一起就会飞走
+Siesta de tortuga|Turtle nap|Migdiada de tortuga|Sieste de tortue|Schildkrötenschläfchen|Pisolino di tartaruga|Sesta de tartaruga|Schildpaddendutje|Kaplumbağa şekerlemesi|カメの昼寝|거북의 낮잠|海龟午睡
+Se cansa la mitad en cada tramo|Tires half as much each leg|Es cansa la meitat a cada tram|Se fatigue moitié moins à chaque étape|Ermüdet pro Etappe nur halb so stark|Si stanca la metà a ogni tappa|Cansa-se metade em cada etapa|Wordt per etappe half zo moe|Her etapta yarı yarıya yorulur|区間ごとの疲れが半分|구간마다 절반만 지쳐요|每段航程疲劳减半
+Carey|Tortoiseshell|Carei|Écaille|Schildpatt|Tartaruga|Tartaruga|Schildpad|Bağa|べっ甲|대모|玳瑁
+Coral|Coral|Corall|Corail|Koralle|Corallo|Coral|Koraal|Mercan|サンゴ|산호|珊瑚
+Jade|Jade|Jade|Jade|Jade|Giada|Jade|Jade|Yeşim|翡翠|옥|翡翠
+Oro|Gold|Or|Or|Gold|Oro|Ouro|Goud|Altın|金|황금|黄金
+Hielo|Ice|Gel|Glace|Eis|Ghiaccio|Gelo|IJs|Buz|氷|얼음|冰
+Lava|Lava|Lava|Lave|Lava|Lava|Lava|Lava|Lav|溶岩|용암|熔岩
+Diamante|Diamond|Diamant|Diamant|Diamant|Diamante|Diamante|Diamant|Elmas|ダイヤ|다이아|钻石
+Galaxia|Galaxy|Galàxia|Galaxie|Galaxie|Galassia|Galáxia|Melkweg|Galaksi|銀河|은하|银河
+Bosque|Forest|Bosc|Forêt|Wald|Bosco|Bosque|Bos|Koru|森|숲|森林
+Perla|Pearl|Perla|Perle|Perle|Perla|Pérola|Parel|İnci|真珠|진주|珍珠
+Real|Royal|Reial|Royale|Royal|Reale|Real|Koninklijk|Kraliyet|ロイヤル|로열|皇家
+Obsidiana|Obsidian|Obsidiana|Obsidienne|Obsidian|Ossidiana|Obsidiana|Obsidiaan|Obsidyen|黒曜石|흑요석|黑曜石
+Caramelo|Candy|Caramel|Bonbon|Bonbon|Caramella|Rebuçado|Snoep|Şeker|キャンディ|캔디|糖果
+Fuego azul|Blue fire|Foc blau|Feu bleu|Blaues Feuer|Fuoco blu|Fogo azul|Blauw vuur|Mavi ateş|青い炎|푸른 불꽃|蓝焰
+Viajera|Traveler|Viatgera|Voyageuse|Reise|Viaggiatrice|Viajante|Reiziger|Gezgin|旅人|여행자|旅行者
+Arcoíris|Rainbow|Arc de Sant Martí|Arc-en-ciel|Regenbogen|Arcobaleno|Arco-íris|Regenboog|Gökkuşağı|虹|무지개|彩虹
+Estable|Steady|Estable|Stable|Stabil|Stabile|Estável|Stabiel|Dengede|安定|안정|平稳
+Cuidado|Careful|Compte|Attention|Vorsicht|Attento|Cuidado|Pas op|Dikkat|注意|조심|小心
+¡Peligro!|Danger!|Perill!|Danger !|Gefahr!|Pericolo!|Perigo!|Gevaar!|Tehlike!|危険！|위험!|危险！
+Elefante rosa|Pink elephant|Elefant rosa|Éléphant rose|Rosa Elefant|Elefante rosa|Elefante rosa|Roze olifant|Pembe fil|ピンクのゾウ|분홍 코끼리|粉红大象
+Oveja negra|Black sheep|Ovella negra|Mouton noir|Schwarzes Schaf|Pecora nera|Ovelha negra|Zwart schaap|Kara koyun|黒いヒツジ|검은 양|黑绵羊
+Pingüino de hielo|Ice penguin|Pingüí de gel|Pingouin de glace|Eispinguin|Pinguino di ghiaccio|Pinguim de gelo|IJspinguïn|Buz penguen|氷のペンギン|얼음 펭귄|冰企鹅
+Cabra nevada|Snowy goat|Cabra nevada|Chèvre des neiges|Schneeziege|Capra delle nevi|Cabra da neve|Sneeuwgeit|Kar keçisi|雪のヤギ|눈 염소|雪山羊
+Ratón menta|Mint mouse|Ratolí menta|Souris menthe|Minzmaus|Topo menta|Rato menta|Muntmuis|Nane fare|ミントネズミ|민트 쥐|薄荷鼠
+Canguro lila|Lilac kangaroo|Cangur lila|Kangourou lilas|Lila Känguru|Canguro lilla|Canguru lilás|Lila kangoeroe|Leylak kanguru|ライラックカンガルー|라일락 캥거루|淡紫袋鼠
+Cerdo galaxia|Galaxy pig|Porc galàxia|Cochon galaxie|Galaxieschwein|Maiale galassia|Porco galáxia|Melkwegvarken|Galaksi domuz|銀河ブタ|은하 돼지|银河小猪
+Oso polar|Polar bear|Ós polar|Ours polaire|Eisbär|Orso polare|Urso polar|IJsbeer|Kutup ayısı|シロクマ|북극곰|北极熊
+León de fuego|Fire lion|Lleó de foc|Lion de feu|Feuerlöwe|Leone di fuoco|Leão de fogo|Vuurleeuw|Ateş aslanı|炎のライオン|불꽃 사자|火焰狮
+Sonido: todo|Sound: all|So: tot|Son : tout|Ton: alles|Suono: tutto|Som: tudo|Geluid: alles|Ses: hepsi|サウンド：すべて|소리: 전체|声音：全部
+Sonido: sin música|Sound: no music|So: sense música|Son : sans musique|Ton: ohne Musik|Suono: senza musica|Som: sem música|Geluid: zonder muziek|Ses: müziksiz|サウンド：音楽なし|소리: 음악 없음|声音：无音乐
+Sonido: apagado|Sound: off|So: apagat|Son : coupé|Ton: aus|Suono: spento|Som: desligado|Geluid: uit|Ses: kapalı|サウンド：オフ|소리: 끔|声音：关闭
+Con música|Music on|Amb música|Musique activée|Mit Musik|Con musica|Com música|Muziek aan|Müzik açık|音楽オン|음악 켬|音乐开
+Sin música|Music off|Sense música|Musique coupée|Ohne Musik|Senza musica|Sem música|Muziek uit|Müzik kapalı|音楽オフ|음악 끔|音乐关
+Sin sonido|Sound off|Sense so|Son coupé|Ton aus|Senza suono|Sem som|Geluid uit|Ses kapalı|サウンドオフ|소리 끔|静音
+Haz un trío|Make a trio|Fes un trio|Fais un trio|Bilde ein Trio|Fai un trio|Faz um trio|Maak een trio|Bir üçlü yap|トリオを1回作る|트리오 만들기|组成一次三连
+Haz # tríos en una partida|Make # trios in one game|Fes # trios en una partida|Fais # trios en une partie|# Trios in einem Spiel|Fai # trii in una partita|Faz # trios numa partida|Maak # trio's in één spel|Bir oyunda # üçlü yap|1ゲームでトリオ#回|한 판에 트리오 #번|一局内组成#次三连
+Llega al primer puerto|Reach the first port|Arriba al primer port|Atteins le premier port|Erreiche den ersten Hafen|Arriva al primo porto|Chega ao primeiro porto|Bereik de eerste haven|İlk limana ulaş|最初の港に着く|첫 항구 도착|到达第一个港口
+Llega a # puertos en una partida|Reach # ports in one game|Arriba a # ports en una partida|Atteins # ports en une partie|# Häfen in einem Spiel|Raggiungi # porti in una partita|Chega a # portos numa partida|Bereik # havens in één spel|Bir oyunda # limana ulaş|1ゲームで#港に着く|한 판에 항구 #곳 도착|一局内到达#个港口
+Sube # elefantes a bordo|Board # elephants|Puja # elefants a bord|Embarque # éléphants|# Elefanten an Bord holen|Imbarca # elefanti|Embarca # elefantes|Neem # olifanten aan boord|# fili bindir|ゾウを#頭乗せる|코끼리 #마리 태우기|让#只大象上船
+Encadena # sueltas perfectas|Chain # perfect drops|Encadena # deixades perfectes|Enchaîne # lâchers parfaits|# perfekte Abwürfe in Folge|Concatena # lanci perfetti|Encadeia # largadas perfeitas|# perfecte worpen op rij|Üst üste # kusursuz bırakış|完璧を#回連続|완벽 #번 연속|连续#次完美投放
+Lleva un animal dorado a puerto|Bring a golden animal to port|Porta un animal daurat a port|Amène un animal doré au port|Bring ein goldenes Tier in den Hafen|Porta un animale dorato in porto|Leva um animal dourado ao porto|Breng een gouden dier naar de haven|Limana altın hayvan götür|金の動物を港へ運ぶ|황금 동물을 항구로|把一只金色动物带到港口
+Lleva # dorados a puerto|Bring # golden ones to port|Porta # daurats a port|Amène # dorés au port|Bring # goldene in den Hafen|Porta # dorati in porto|Leva # dourados ao porto|Breng # gouden dieren naar de haven|Limana # altın hayvan götür|金の動物を#匹港へ|황금 동물 #마리 항구로|把#只金色动物带到港口
+Sálvate por los pelos|Survive a close call|Salva't pels pèls|Sauve-toi de justesse|Rette dich ganz knapp|Salvati per un pelo|Salva-te por um triz|Red je op het nippertje|Kıl payı kurtul|間一髪で助かる|아슬아슬하게 살아남기|惊险脱险一次
+Sálvate por los pelos # veces|Survive # close calls|Salva't pels pèls # cops|Sauve-toi de justesse # fois|Rette dich #-mal ganz knapp|Salvati per un pelo # volte|Salva-te por um triz # vezes|Red je # keer op het nippertje|# kez kıl payı kurtul|間一髪で#回助かる|아슬아슬하게 #번 살아남기|惊险脱险#次
+Consigue # puntos en una partida|Score # points in one game|Aconsegueix # punts en una partida|Marque # points en une partie|# Punkte in einem Spiel|Fai # punti in una partita|Faz # pontos numa partida|Haal # punten in één spel|Bir oyunda # puan yap|1ゲームで#点取る|한 판에 #점 얻기|一局内获得#分
+Misión cumplida: %|Mission complete: %|Missió complerta: %|Mission accomplie : %|Mission erfüllt: %|Missione compiuta: %|Missão cumprida: %|Missie voltooid: %|Görev tamam: %|ミッション達成：%|미션 완료: %|任务完成：%
+# misión cumplida|# mission completed|# missió complerta|# mission accomplie|# Mission erfüllt|# missione compiuta|# missão cumprida|# missie voltooid|# görev tamamlandı|ミッション#件達成|미션 #개 완료|完成#个任务
+# misiones cumplidas|# missions completed|# missions complertes|# missions accomplies|# Missionen erfüllt|# missioni compiute|# missões cumpridas|# missies voltooid|# görev tamamlandı|ミッション#件達成|미션 #개 완료|完成#个任务
+Animales|Animals|Animals|Animaux|Tiere|Animali|Animais|Dieren|Hayvanlar|動物|동물|动物
+A bordo # de #. Elige quién viaja contigo.|On board: # of #. Choose who travels with you.|A bord # de #. Tria qui viatja amb tu.|À bord : # sur #. Choisis qui voyage avec toi.|An Bord: # von #. Wähle, wer mitreist.|A bordo # su #. Scegli chi viaggia con te.|A bordo # de #. Escolhe quem viaja contigo.|Aan boord: # van #. Kies wie er meereist.|Gemide #/#. Kimin geleceğini seç.|乗船 #/#。一緒に旅する動物を選ぼう。|탑승 #/#. 함께할 동물을 골라요.|已上船 #/#。选择同行的动物。
+Mejoras|Upgrades|Millores|Améliorations|Upgrades|Migliorie|Melhorias|Upgrades|Geliştirme|強化|강화|强化
+Para siempre. No cuentan en el reto del día.|Permanent. They don't count in the daily challenge.|Per sempre. No compten al repte del dia.|Permanentes. Sans effet dans le défi du jour.|Dauerhaft. Zählen nicht in der Tagesaufgabe.|Per sempre. Non valgono nella sfida del giorno.|Para sempre. Não contam no desafio do dia.|Voor altijd. Tellen niet mee in de dagelijkse uitdaging.|Kalıcı. Günün görevinde geçmez.|ずっと有効。デイリーチャレンジでは無効。|영구 적용. 오늘의 도전에는 적용 안 돼요.|永久有效。每日挑战中无效。
+Colores|Colors|Colors|Couleurs|Farben|Colori|Cores|Kleuren|Renkler|カラー|색상|颜色
+Para tu tortuga y tus animales. Los raros salen en el cofre.|For your turtle and animals. Rare ones come from the chest.|Per a la teva tortuga i els teus animals. Els rars surten al cofre.|Pour ta tortue et tes animaux. Les rares sont dans le coffre.|Für Schildkröte und Tiere. Seltene stecken in der Truhe.|Per la tartaruga e gli animali. I rari sono nel forziere.|Para a tua tartaruga e os teus animais. Os raros saem no baú.|Voor je schildpad en dieren. Zeldzame zitten in de kist.|Kaplumbağan ve hayvanların için. Nadirler sandıktan çıkar.|カメと動物用。レアは宝箱から出る。|거북과 동물용. 희귀 색은 상자에서 나와요.|给海龟和动物换色。稀有颜色来自宝箱。
+Adornos|Hats|Adorns|Déco|Schmuck|Accessori|Adornos|Hoedjes|Süsler|かざり|장식|装饰
+Algo para lucir en la cabeza.|Something to wear on your head.|Alguna cosa per lluir al cap.|De quoi orner sa tête.|Etwas Schickes für den Kopf.|Qualcosa da sfoggiare in testa.|Algo para usar na cabeça.|Iets moois voor op je hoofd.|Başına takmalık bir şey.|頭につけるもの。|머리에 쓰는 장식이에요.|戴在头上的装饰。
+Flor|Flower|Flor|Fleur|Blume|Fiore|Flor|Bloem|Çiçek|花|꽃|花朵
+Sombrero|Hat|Barret|Chapeau|Hut|Cappello|Chapéu|Hoed|Şapka|ぼうし|모자|帽子
+Gafas de sol|Sunglasses|Ulleres de sol|Lunettes|Sonnenbrille|Occhiali|Óculos de sol|Zonnebril|Gözlük|サングラス|선글라스|墨镜
+Gorro de chef|Chef hat|Barret de xef|Toque|Kochmütze|Cappello da chef|Chapéu de chef|Koksmuts|Aşçı şapkası|コック帽|요리사 모자|厨师帽
+Pirata|Pirate|Pirata|Pirate|Pirat|Pirata|Pirata|Piraat|Korsan|海賊|해적|海盗
+Vikingo|Viking|Víking|Viking|Wikinger|Vichingo|Viking|Viking|Viking|バイキング|바이킹|维京
+Corona|Crown|Corona|Couronne|Krone|Corona|Coroa|Kroon|Taç|王冠|왕관|皇冠
+Mago|Wizard|Mag|Magicien|Zauberer|Mago|Mago|Tovenaar|Büyücü|魔法使い|마법사|巫师
+Astronauta|Astronaut|Astronauta|Astronaute|Astronaut|Astronauta|Astronauta|Astronaut|Astronot|宇宙飛行士|우주인|宇航员
+Ángel|Angel|Àngel|Ange|Engel|Angelo|Anjo|Engel|Melek|天使|천사|天使
+Lazo|Bow|Llaç|Nœud|Schleife|Fiocco|Laço|Strik|Kurdele|リボン|리본|蝴蝶结
+Capitán|Captain|Capità|Capitaine|Kapitän|Capitano|Capitão|Kapitein|Kaptan|船長|선장|船长
+Gorro de lana|Wool hat|Gorra de llana|Bonnet|Wollmütze|Berretto|Gorro de lã|Wollen muts|Bere|ニット帽|털모자|毛线帽
+Unicornio|Unicorn|Unicorn|Licorne|Einhorn|Unicorno|Unicórnio|Eenhoorn|Tek boynuz|ユニコーン|유니콘|独角兽
+Ayudas|Boosts|Ajudes|Bonus|Hilfen|Aiuti|Ajudas|Hulpjes|Yardım|おたすけ|도움|道具
+Se gastan al empezar la próxima partida libre.|Used up when your next free game starts.|Es gasten en començar la propera partida lliure.|Utilisés au début de ta prochaine partie libre.|Werden beim nächsten freien Spiel verbraucht.|Si consumano all'inizio della prossima partita libera.|Gastam-se ao começar a próxima partida livre.|Worden gebruikt bij je volgende vrije spel.|Sonraki serbest oyunda harcanır.|次のフリープレイ開始時に消費。|다음 자유 게임을 시작하면 사용돼요.|下次自由游戏开始时消耗。
+%. Ahora: nivel #|%. Now: level #|%. Ara: nivell #|%. Actuel : niveau #|%. Jetzt: Stufe #|%. Ora: livello #|%. Agora: nível #|%. Nu: niveau #|%. Şimdi: seviye #|%。現在レベル#|%. 현재 #단계|%。当前：#级
+%. Ahora: nivel #.|%. Now: level #.|%. Ara: nivell #.|%. Actuel : niveau #.|%. Jetzt: Stufe #.|%. Ora: livello #.|%. Agora: nível #.|%. Nu: niveau #.|%. Şimdi: seviye #.|%。現在レベル#。|%. 현재 #단계.|%。当前：#级。
+Así te quedaría.|This is how it looks.|Així et quedaria.|Voilà le résultat.|So sieht es aus.|Ecco come ti starebbe.|Ficaria assim.|Zo ziet het eruit.|Böyle görünür.|こんな感じ。|이렇게 보여요.|效果如图。
+Sale en el cofre|Found in the chest|Surt al cofre|Dans le coffre|Aus der Truhe|Si trova nel forziere|Sai no baú|Zit in de kist|Sandıktan çıkar|宝箱から出る|상자에서 나와요|来自宝箱
+Ver Premium|See Premium|Veure Premium|Voir Premium|Premium ansehen|Vedi Premium|Ver Premium|Bekijk Premium|Premium'u gör|プレミアムを見る|프리미엄 보기|查看高级版
+Muy raro. Antes necesitas tener ese animal.|Very rare. You need that animal first.|Molt rar. Abans necessites tenir aquest animal.|Très rare. Il te faut d'abord cet animal.|Sehr selten. Du brauchst zuerst das Tier.|Molto raro. Prima ti serve quell'animale.|Muito raro. Primeiro precisas desse animal.|Zeer zeldzaam. Je hebt eerst dat dier nodig.|Çok nadir. Önce o hayvan gerekli.|激レア。先にその動物が必要。|아주 희귀해요. 먼저 그 동물이 필요해요.|非常稀有。需要先拥有该动物。
+Muy raro. Hay un cofre gratis cada # horas.|Very rare. There's a free chest every # hours.|Molt rar. Hi ha un cofre gratis cada # hores.|Très rare. Un coffre gratuit toutes les # heures.|Sehr selten. Alle # Stunden gibt es eine Gratistruhe.|Molto raro. C'è un forziere gratis ogni # ore.|Muito raro. Há um baú grátis a cada # horas.|Zeer zeldzaam. Elke # uur een gratis kist.|Çok nadir. Her # saatte bir ücretsiz sandık var.|激レア。#時間ごとに無料の宝箱。|아주 희귀해요. #시간마다 무료 상자가 있어요.|非常稀有。每#小时有一个免费宝箱。
+Exclusiva de Premium.|Premium only.|Exclusiva de Premium.|Réservée à Premium.|Nur mit Premium.|Esclusiva di Premium.|Exclusiva do Premium.|Alleen met Premium.|Premium'a özel.|プレミアム限定。|프리미엄 전용.|高级版专属。
+Llega al nivel #|Reach level #|Arriba al nivell #|Atteins le niveau #|Erreiche Level #|Raggiungi il livello #|Chega ao nível #|Bereik level #|# seviyeye ulaş|レベル#で解放|레벨 # 달성|达到#级
+Se gana jugando. Ahora eres nivel #.|Earned by playing. You're level # now.|Es guanya jugant. Ara ets nivell #.|S'obtient en jouant. Tu es niveau #.|Verdienst du beim Spielen. Du bist Level #.|Si ottiene giocando. Ora sei al livello #.|Ganha-se a jogar. Agora és nível #.|Verdien je door te spelen. Je bent nu level #.|Oynayarak kazanılır. Şu an # seviyesindesin.|遊ぶともらえる。今はレベル#。|플레이로 얻어요. 현재 레벨 #.|通过游玩获得。当前#级。
+Necesitas # estrellas|You need # stars|Necessites # estrelles|Il faut # étoiles|# Sterne nötig|Ti servono # stelle|Precisas de # estrelas|Je hebt # sterren nodig|# yıldız gerekli|星が#個必要|별 #개 필요|需要#颗星
+Se gana en el álbum. Llevas #.|Earned in the album. You have #.|Es guanya a l'àlbum. En portes #.|S'obtient dans l'album. Tu en as #.|Verdienst du im Album. Du hast #.|Si ottiene nell'album. Ne hai #.|Ganha-se no álbum. Tens #.|Verdien je in het album. Je hebt er #.|Albümde kazanılır. Şu an #.|アルバムで獲得。今#個。|앨범에서 얻어요. 현재 #개.|在相册中获得。已有#颗。
+Te faltan # monedas|You need # more coins|Et falten # monedes|Il te manque # pièces|Dir fehlen # Münzen|Ti mancano # monete|Faltam-te # moedas|Je komt # munten tekort|# para daha gerekli|コインが#足りない|코인 #개 부족|还差#金币
+Comprar por %|Buy for %|Comprar per %|Acheter pour %|Kaufen für %|Compra per %|Comprar por %|Kopen voor %|Satın al: %|%で購入|%에 구매|购买 %
+Subir por %|Upgrade for %|Pujar per %|Améliorer pour %|Verbessern für %|Migliora per %|Subir por %|Verbeteren voor %|Yükselt: %|%で強化|%에 강화|升级 %
+Ya está al máximo|Already at max|Ja és al màxim|Déjà au maximum|Schon auf Maximum|Già al massimo|Já está no máximo|Al op het maximum|Zaten en üstte|最大です|이미 최대예요|已满级
+Al máximo|Maxed|Al màxim|Au max|Maximal|Al massimo|No máximo|Maximaal|En üst|最大|최대|已满
+Lista|Ready|A punt|Prêt|Bereit|Pronto|Pronta|Klaar|Hazır|準備OK|준비됨|就绪
+Lista para la próxima partida|Ready for your next game|A punt per a la propera partida|Prêt pour la prochaine partie|Bereit fürs nächste Spiel|Pronto per la prossima partita|Pronta para a próxima partida|Klaar voor je volgende spel|Sonraki oyuna hazır|次のゲームで使う|다음 판에 사용|下局可用
+Tuyo|Owned|Teu|Acquis|Deins|Tuo|Teu|Van jou|Senin|入手済み|보유|已拥有
+A bordo|On board|A bord|À bord|An Bord|A bordo|A bordo|Aan boord|Gemide|乗船中|탑승 중|已上船
+El elefante viaja siempre|The elephant always travels|L'elefant viatja sempre|L'éléphant voyage toujours|Der Elefant reist immer mit|L'elefante viaggia sempre|O elefante viaja sempre|De olifant reist altijd mee|Fil her zaman gelir|ゾウはいつも一緒|코끼리는 항상 함께해요|大象总是同行
+Necesitas al menos # a bordo|You need at least # on board|Necessites almenys # a bord|Il en faut au moins # à bord|Mindestens # an Bord nötig|Servono almeno # a bordo|Precisas de pelo menos # a bordo|Je hebt er minstens # aan boord nodig|En az # hayvan gerekli|#匹以上必要|최소 #마리 필요|至少需要#只
+Dejar en tierra|Leave ashore|Deixar a terra|Laisser à terre|An Land lassen|Lascia a terra|Deixar em terra|Aan land laten|Karada bırak|降ろす|내리기|留在岸上
+Deja a otro en tierra primero|Leave another one ashore first|Deixa'n un altre a terra primer|Laisse d'abord un autre à terre|Lass zuerst ein anderes an Land|Prima lasciane un altro a terra|Deixa outro em terra primeiro|Laat eerst een ander aan land|Önce başkasını karada bırak|先に1匹降ろそう|먼저 한 마리를 내리세요|先让另一只下船
+Subir a bordo|Take on board|Pujar a bord|Embarquer|An Bord nehmen|Fai salire a bordo|Embarcar|Aan boord nemen|Gemiye al|乗せる|태우기|让它上船
+Quitar|Remove|Treure|Retirer|Ablegen|Togli|Tirar|Afdoen|Çıkar|はずす|벗기|取下
+Puesto|On|Posat|Porté|An|Indossato|Em uso|Aan|Takılı|使用中|착용 중|使用中
+Usado|In use|En ús|Utilisé|In Gebrauch|In uso|Em uso|In gebruik|Kullanımda|使用中|사용 중|使用中
+Poner|Wear|Posar|Mettre|Anlegen|Indossa|Usar|Dragen|Tak|つける|착용|使用
+Recompensa en|Reward in|Recompensa en|Récompense dans|Belohnung in|Ricompensa tra|Recompensa em|Beloning over|Ödüle kalan|報酬まで|보상까지|奖励倒计时
+¡Recompensa lista!|Reward ready!|Recompensa a punt!|Récompense prête !|Belohnung bereit!|Ricompensa pronta!|Recompensa pronta!|Beloning klaar!|Ödül hazır!|報酬ゲット！|보상 준비 완료!|奖励已就绪！
+Anuncio|Ad|Anunci|Publicité|Werbung|Annuncio|Anúncio|Advertentie|Reklam|広告|광고|广告
+Salir sin premio|Leave without reward|Sortir sense premi|Quitter sans récompense|Ohne Belohnung schließen|Esci senza premio|Sair sem prémio|Stoppen zonder beloning|Ödülsüz çık|報酬なしで閉じる|보상 없이 닫기|放弃奖励并关闭
+Aquí irá un anuncio de verdad en la app. Esto es una simulación.|The app will show a real ad here. This is a simulation.|Aquí hi anirà un anunci de veritat a l'app. Això és una simulació.|Une vraie pub s'affichera ici dans l'app. Ceci est une simulation.|In der App läuft hier echte Werbung. Das ist eine Simulation.|Nell'app qui ci sarà un vero annuncio. Questa è una simulazione.|Na app haverá aqui um anúncio a sério. Isto é uma simulação.|In de app komt hier een echte advertentie. Dit is een simulatie.|Uygulamada burada gerçek reklam olacak. Bu bir simülasyon.|アプリでは本物の広告が出ます。これはテストです。|앱에서는 실제 광고가 나와요. 지금은 시뮬레이션이에요.|正式版会在此播放真实广告。这只是模拟。
+# h|# h|# h|# h|# Std.|# h|# h|# u|# sa|#時間|#시간|#小时
+# min|# min|# min|# min|# Min.|# min|# min|# min|# dk|#分|#분|#分钟
+# h # min|# h # min|# h # min|# h # min|# Std. # Min.|# h # min|# h # min|# u # min|# sa # dk|#時間#分|#시간 #분|#小时#分
+¡Ábrelo!|Open it!|Obre'l!|Ouvre-le !|Öffnen!|Aprilo!|Abre!|Open!|Aç!|開ける！|열기!|打开！
+Cofre en %|Chest in %|Cofre en %|Coffre dans %|Truhe in %|Forziere tra %|Baú em %|Kist over %|Sandığa %|宝箱まで%|상자까지 %|宝箱 %后
+Cofre gratis en %|Free chest in %|Cofre gratis en %|Coffre gratuit dans %|Gratistruhe in %|Forziere gratis tra %|Baú grátis em %|Gratis kist over %|Ücretsiz sandığa %|無料の宝箱まで%|무료 상자까지 %|免费宝箱 %后
+Abrir cofre gratis|Open free chest|Obrir cofre gratis|Ouvrir le coffre gratuit|Gratistruhe öffnen|Apri forziere gratis|Abrir baú grátis|Open gratis kist|Ücretsiz sandığı aç|無料の宝箱を開ける|무료 상자 열기|打开免费宝箱
+Cofre|Chest|Cofre|Coffre|Truhe|Forziere|Baú|Kist|Sandık|宝箱|상자|宝箱
+Cofre gratis|Free chest|Cofre gratis|Coffre gratuit|Gratistruhe|Forziere gratis|Baú grátis|Gratis kist|Ücretsiz sandık|無料の宝箱|무료 상자|免费宝箱
+Premium|Premium|Premium|Premium|Premium|Premium|Premium|Premium|Premium|プレミアム|프리미엄|高级版
+Vuelve en %|Come back in %|Torna en %|Reviens dans %|Wieder da in %|Torna tra %|Volta em %|Kom terug over %|% sonra gel|あと%|% 후에 오세요|%后再来
+¡Tu cofre está listo!|Your chest is ready!|El teu cofre està a punt!|Ton coffre est prêt !|Deine Truhe ist bereit!|Il tuo forziere è pronto!|O teu baú está pronto!|Je kist staat klaar!|Sandığın hazır!|宝箱が開けられるよ！|상자가 준비됐어요!|你的宝箱准备好了！
+Si no sale un color raro antes, el cofre número # lo trae seguro. Llevas #.|If no rare color drops first, chest number # always has one. You're at #.|Si no surt abans un color rar, el cofre número # el porta segur. En portes #.|Sans couleur rare d'ici là, le coffre n° # en contient une à coup sûr. Tu en es à #.|Kommt vorher keine seltene Farbe, bringt sie Truhe Nummer # sicher. Bisher: #.|Se prima non esce un colore raro, il forziere numero # lo contiene di sicuro. Sei a #.|Se não sair antes uma cor rara, o baú número # traz uma de certeza. Vais em #.|Valt er eerder geen zeldzame kleur, dan zit er in kist # zeker een. Je zit op #.|Daha önce nadir renk çıkmazsa #. sandıkta kesin çıkar. Şu an #.|レアカラーが出なければ#個目の宝箱で必ず出る。今#個。|희귀 색이 안 나오면 #번째 상자에서 반드시 나와요. 현재 #개.|若一直没出稀有颜色，第#个宝箱必出。已开#个。
+Ya tienes todos los colores raros.|You have every rare color.|Ja tens tots els colors rars.|Tu as toutes les couleurs rares.|Du hast alle seltenen Farben.|Hai già tutti i colori rari.|Já tens todas as cores raras.|Je hebt alle zeldzame kleuren.|Bütün nadir renkler sende.|レアカラーは全部そろった。|희귀 색을 모두 모았어요.|你已集齐所有稀有颜色。
+Abrir|Open|Obrir|Ouvrir|Öffnen|Apri|Abrir|Openen|Aç|開ける|열기|打开
+¡Color raro! %|Rare color! %|Color rar! %|Couleur rare ! %|Seltene Farbe! %|Colore raro! %|Cor rara! %|Zeldzame kleur! %|Nadir renk! %|レアカラー！%|희귀 색! %|稀有颜色！%
+Concha %|% shell|Closca %|Carapace %|Panzer: %|Guscio %|Carapaça %|Schild: %|% kabuk|甲羅「%」|% 등딱지|%龟壳
+Ya lo llevas puesto. Puedes cambiarlo en la tienda.|You're already wearing it. Change it in the shop.|Ja el portes posat. El pots canviar a la botiga.|Déjà équipé. Change-le dans la boutique.|Schon angelegt. Ändern kannst du es im Shop.|Lo indossi già. Puoi cambiarlo nel negozio.|Já está em uso. Podes mudar na loja.|Je draagt hem al. Wisselen kan in de winkel.|Şimdiden takılı. Mağazadan değiştirebilirsin.|もう着けています。お店で変更できます。|이미 착용했어요. 상점에서 바꿀 수 있어요.|已经换上了。可在商店更换。
+Doble por ser Premium.|Doubled thanks to Premium.|Doble per ser Premium.|Doublé grâce à Premium.|Verdoppelt dank Premium.|Raddoppiato grazie a Premium.|A dobrar por seres Premium.|Verdubbeld dankzij Premium.|Premium sayesinde iki kat.|プレミアムで2倍。|프리미엄이라 두 배!|高级版双倍。
+Recoger|Collect|Recollir|Récupérer|Abholen|Ritira|Recolher|Ophalen|Al|受け取る|받기|领取
+Ver anuncio y duplicar|Watch ad to double|Veure anunci i duplicar|Voir une pub et doubler|Werbung ansehen & verdoppeln|Guarda annuncio e raddoppia|Ver anúncio e duplicar|Bekijk advertentie en verdubbel|Reklam izle, ikiye katla|広告を見て2倍|광고 보고 두 배|看广告翻倍
+Duplicar monedas|Double coins|Duplicar monedes|Doubler les pièces|Münzen verdoppeln|Raddoppia le monete|Duplicar moedas|Verdubbel munten|Paraları ikiye katla|コインを2倍|코인 두 배|金币翻倍
+¡Duplicado!|Doubled!|Duplicat!|Doublé !|Verdoppelt!|Raddoppiato!|Duplicado!|Verdubbeld!|İkiye katlandı!|2倍！|두 배!|已翻倍！
+Gracias. Ya eres Premium.|Thanks. You're Premium now.|Gràcies. Ja ets Premium.|Merci. Te voilà Premium.|Danke. Du hast jetzt Premium.|Grazie. Ora sei Premium.|Obrigado. Já és Premium.|Bedankt. Je bent nu Premium.|Teşekkürler. Artık Premium'sun.|ありがとう。プレミアムになりました。|감사합니다. 이제 프리미엄이에요.|谢谢。你已是高级版用户。
+Un solo pago, para siempre. Esto es una simulación: no se cobra nada.|One payment, forever. This is a simulation: nothing is charged.|Un sol pagament, per sempre. Això és una simulació: no es cobra res.|Un seul paiement, à vie. Simulation : rien n'est débité.|Einmal zahlen, für immer. Simulation: Es wird nichts berechnet.|Un solo pagamento, per sempre. È una simulazione: nessun addebito.|Um só pagamento, para sempre. Isto é uma simulação: nada é cobrado.|Eén keer betalen, voor altijd. Dit is een simulatie: er wordt niets afgeschreven.|Tek ödeme, sonsuza dek. Bu bir simülasyon: ücret alınmaz.|一度の購入でずっと有効。これはテストで課金されません。|한 번 결제로 영구 이용. 시뮬레이션이라 결제되지 않아요.|一次付费，永久有效。这是模拟，不会扣款。
+Un solo pago, para siempre.|One payment, forever.|Un sol pagament, per sempre.|Un seul paiement, à vie.|Einmal zahlen, für immer.|Un solo pagamento, per sempre.|Um só pagamento, para sempre.|Eén keer betalen, voor altijd.|Tek ödeme, sonsuza dek.|一度の購入でずっと有効。|한 번 결제로 영구 이용.|一次付费，永久有效。
+Deshacer la prueba|Undo test|Desfer la prova|Annuler le test|Test rückgängig machen|Annulla la prova|Desfazer o teste|Test ongedaan maken|Denemeyi geri al|テストを取り消す|테스트 취소|撤销测试
+En la app, aquí se recupera la compra si cambias de móvil.|In the app, this restores your purchase on a new phone.|A l'app, aquí es recupera la compra si canvies de mòbil.|Dans l'app, ceci restaure ton achat sur un nouveau téléphone.|In der App stellst du hier deinen Kauf auf einem neuen Handy wieder her.|Nell'app, qui recuperi l'acquisto se cambi telefono.|Na app, aqui recuperas a compra se mudares de telemóvel.|In de app herstel je hier je aankoop op een nieuwe telefoon.|Uygulamada, telefon değiştirince satın alma buradan geri yüklenir.|アプリでは機種変更時にここで購入を復元できます。|앱에서는 폰을 바꿨을 때 여기서 구매를 복원해요.|在正式版中，换手机后可在此恢复购买。
+Compra restaurada.|Purchase restored.|Compra restaurada.|Achat restauré.|Kauf wiederhergestellt.|Acquisto ripristinato.|Compra restaurada.|Aankoop hersteld.|Satın alma geri yüklendi.|購入を復元しました。|구매를 복원했어요.|已恢复购买。
+No hay ninguna compra que restaurar.|There's no purchase to restore.|No hi ha cap compra per restaurar.|Aucun achat à restaurer.|Kein Kauf zum Wiederherstellen.|Nessun acquisto da ripristinare.|Não há compras para restaurar.|Er is geen aankoop om te herstellen.|Geri yüklenecek satın alma yok.|復元できる購入はありません。|복원할 구매가 없어요.|没有可恢复的购买。
+No se ha podido completar la compra.|The purchase couldn't be completed.|No s'ha pogut completar la compra.|L'achat n'a pas pu aboutir.|Der Kauf konnte nicht abgeschlossen werden.|Impossibile completare l'acquisto.|Não foi possível concluir a compra.|De aankoop is niet gelukt.|Satın alma tamamlanamadı.|購入を完了できませんでした。|구매를 완료하지 못했어요.|无法完成购买。
+Ahora no hay anuncios. Prueba en un rato.|No ads right now. Try again in a while.|Ara no hi ha anuncis. Prova-ho d'aquí a una estona.|Pas de pub pour le moment. Réessaie plus tard.|Gerade keine Werbung verfügbar. Versuch es später.|Nessun annuncio al momento. Riprova più tardi.|Agora não há anúncios. Tenta daqui a pouco.|Nu geen advertenties. Probeer het straks weer.|Şu an reklam yok. Biraz sonra dene.|今は広告がありません。後で試してね。|지금은 광고가 없어요. 잠시 후 다시 시도하세요.|暂时没有广告，请稍后再试。
+Conectando con la tienda…|Connecting to the store…|Connectant amb la botiga…|Connexion à la boutique…|Verbindung zum Store…|Connessione allo store…|A ligar à loja…|Verbinden met de store…|Mağazaya bağlanılıyor…|ストアに接続中…|스토어에 연결 중…|正在连接商店…
+Concha Bosque|Forest shell|Closca Bosc|Carapace Forêt|Wald-Panzer|Guscio Bosco|Carapaça Bosque|Bos-schild|Koru kabuğu|森の甲羅|숲 등딱지|森林龟壳
+Concha Perla|Pearl shell|Closca Perla|Carapace Perle|Perlen-Panzer|Guscio Perla|Carapaça Pérola|Parel-schild|İnci kabuk|真珠の甲羅|진주 등딱지|珍珠龟壳
+Concha Real|Royal shell|Closca Reial|Carapace Royale|Royal-Panzer|Guscio Reale|Carapaça Real|Koninklijk schild|Kraliyet kabuğu|ロイヤル甲羅|로열 등딱지|皇家龟壳
+Concha viajera|Traveler shell|Closca viatgera|Carapace voyageuse|Reise-Panzer|Guscio viaggiatore|Carapaça viajante|Reizigersschild|Gezgin kabuk|旅人の甲羅|여행자 등딱지|旅行者龟壳
+Gorra de capitán|Captain's cap|Gorra de capità|Casquette de capitaine|Kapitänsmütze|Berretto da capitano|Boné de capitão|Kapiteinspet|Kaptan şapkası|船長の帽子|선장 모자|船长帽
+Cuerno de unicornio|Unicorn horn|Banya d'unicorn|Corne de licorne|Einhorn-Horn|Corno di unicorno|Corno de unicórnio|Eenhoornhoorn|Tek boynuz|ユニコーンの角|유니콘 뿔|独角兽之角
+Grumete|Cabin boy|Grumet|Mousse|Schiffsjunge|Mozzo|Grumete|Scheepsjongen|Miço|見習い|견습 선원|见习水手
+Marinero|Sailor|Mariner|Marin|Matrose|Marinaio|Marinheiro|Matroos|Tayfa|水夫|선원|水手
+Timonel|Helmsman|Timoner|Timonier|Steuermann|Timoniere|Timoneiro|Stuurman|Dümenci|操舵手|조타수|舵手
+Contramaestre|Boatswain|Contramestre|Maître d'équipage|Bootsmann|Nostromo|Contramestre|Bootsman|Lostromo|甲板長|갑판장|水手长
+Almirante|Admiral|Almirall|Amiral|Admiral|Ammiraglio|Almirante|Admiraal|Amiral|提督|제독|海军上将
+Leyenda del mar|Sea legend|Llegenda del mar|Légende des mers|Meereslegende|Leggenda del mare|Lenda do mar|Zeelegende|Deniz efsanesi|海の伝説|바다의 전설|海上传奇
+Rango: %|Rank: %|Rang: %|Rang : %|Rang: %|Grado: %|Posto: %|Rang: %|Rütbe: %|階級：%|계급: %|头衔：%
+EXP|XP|EXP|XP|EP|ESP|EXP|XP|XP|EXP|EXP|经验
++# exp|+# XP|+# exp|+# XP|+# EP|+# esp|+# exp|+# XP|+# XP|+# EXP|+# EXP|+#经验
++# monedas|+# coins|+# monedes|+# pièces|+# Münzen|+# monete|+# moedas|+# munten|+# para|+#コイン|코인 +#|+#金币
++# de experiencia|+# experience|+# d'experiència|+# d'expérience|+# Erfahrung|+# di esperienza|+# de experiência|+# ervaring|+# deneyim|経験値+#|경험치 +#|+#经验
++# y %|+# and %|+# i %|+# et %|+# und %|+# e %|+# e %|+# en %|+# ve %|+# と%|+# 및 %|+# 和%
+¡Nivel #!|Level #!|Nivell #!|Niveau # !|Level #!|Livello #!|Nível #!|Level #!|Seviye #!|レベル#！|레벨 #!|等级#！
+Nivel #|Level #|Nivell #|Niveau #|Level #|Livello #|Nível #|Level #|Seviye #|レベル#|레벨 #|等级#
+Nivel #, %|Level #, %|Nivell #, %|Niveau #, %|Level #, %|Livello #, %|Nível #, %|Level #, %|Seviye #, %|レベル#、%|레벨 #, %|等级#，%
+# de # para el nivel #|# of # to level #|# de # per al nivell #|# sur # pour le niveau #|# von # bis Level #|# su # per il livello #|# de # para o nível #|# van # tot level #|#/#, sonraki seviye #|#/#（次はレベル#）|#/#, 다음 레벨 #|#/#，下一级#
+Tu nivel|Your level|El teu nivell|Ton niveau|Dein Level|Il tuo livello|O teu nível|Jouw level|Seviyen|レベル|내 레벨|你的等级
+Ganas experiencia en cada partida: # por jugar, # por punto y # por puerto.|Earn experience every game: # for playing, # per point and # per port.|Guanyes experiència a cada partida: # per jugar, # per punt i # per port.|De l'expérience à chaque partie : # pour jouer, # par point et # par port.|Erfahrung pro Spiel: # fürs Spielen, # pro Punkt und # pro Hafen.|Guadagni esperienza a ogni partita: # per giocare, # per punto e # per porto.|Ganhas experiência em cada partida: # por jogar, # por ponto e # por porto.|Ervaring per spel: # voor het spelen, # per punt en # per haven.|Her oyunda deneyim: oynamaya #, puan başına #, liman başına #.|経験値：プレイで#、1点ごとに#、港ごとに#。|경험치: 플레이 #, 점수당 #, 항구당 #.|每局经验：参与#，每分#，每个港口#。
+¡Que no vuelque!|Don't tip it over!|Que no bolqui!|Ne la renverse pas !|Bloß nicht kippen!|Non farla ribaltare!|Não a deixes virar!|Laat hem niet kantelen!|Sakın devirme!|ひっくり返すな！|뒤집히면 안 돼!|别翻船！
+Jugar|Play|Jugar|Jouer|Spielen|Gioca|Jogar|Spelen|Oyna|プレイ|플레이|开始
+Seguir la partida|Continue|Continuar la partida|Continuer|Weiterspielen|Continua|Continuar|Verder spelen|Devam et|続きから|이어하기|继续游戏
+Empezar de nuevo|Start over|Començar de nou|Recommencer|Neu starten|Ricomincia|Recomeçar|Opnieuw beginnen|Baştan başla|最初から|새로 시작|重新开始
+Reto del día|Daily|Repte del dia|Défi du jour|Tagesaufgabe|Sfida del dì|Desafio diário|Dagelijks|Günün görevi|デイリー|오늘의 도전|每日挑战
+Reto del %|Challenge of %|Repte del %|Défi du %|Aufgabe vom %|Sfida del %|Desafio de %|Uitdaging van %|% görevi|%のチャレンジ|% 도전|%挑战
+Álbum|Album|Àlbum|Album|Album|Album|Álbum|Album|Albüm|アルバム|앨범|相册
+Tienda|Shop|Botiga|Boutique|Shop|Negozio|Loja|Winkel|Mağaza|ショップ|상점|商店
+Inicio|Home|Inici|Accueil|Start|Home|Início|Start|Ana ekran|ホーム|홈|主页
+Volver al inicio|Back to home|Tornar a l'inici|Retour à l'accueil|Zurück zum Start|Torna alla home|Voltar ao início|Terug naar start|Ana ekrana dön|ホームに戻る|홈으로|返回主页
+Idioma|Language|Idioma|Langue|Sprache|Lingua|Idioma|Taal|Dil|言語|언어|语言
+Cerrar|Close|Tancar|Fermer|Schließen|Chiudi|Fechar|Sluiten|Kapat|閉じる|닫기|关闭
+Cerrar la tienda|Close shop|Tancar la botiga|Fermer la boutique|Shop schließen|Chiudi negozio|Fechar loja|Winkel sluiten|Mağazayı kapat|ショップを閉じる|상점 닫기|关闭商店
+Cerrar el reto|Close challenge|Tancar el repte|Fermer le défi|Aufgabe schließen|Chiudi sfida|Fechar desafio|Uitdaging sluiten|Görevi kapat|チャレンジを閉じる|도전 닫기|关闭挑战
+Cerrar el álbum|Close album|Tancar l'àlbum|Fermer l'album|Album schließen|Chiudi album|Fechar álbum|Album sluiten|Albümü kapat|アルバムを閉じる|앨범 닫기|关闭相册
+Récord: #|Best: #|Rècord: #|Record : #|Rekord: #|Record: #|Recorde: #|Record: #|Rekor: #|ベスト: #|최고: #|最佳：#
+%, # puntos|%, # points|%, # punts|%, # points|%, # Punkte|%, # punti|%, # pontos|%, # punten|%, # puan|%、#点|%, #점|%，#分
+%, # punto|%, # point|%, # punt|%, # point|%, # Punkt|%, # punto|%, # ponto|%, # punt|%, # puan|%、#点|%, #점|%，#分
+puntos|points|punts|points|Punkte|punti|pontos|punten|puan|点|점|分
+punto|point|punt|point|Punkt|punto|ponto|punt|puan|点|점|分
+# puntos|# points|# punts|# points|# Punkte|# punti|# pontos|# punten|# puan|#点|#점|#分
+# punto|# point|# punt|# point|# Punkt|# punto|# ponto|# punt|# puan|#点|#점|#分
++# puntos|+# points|+# punts|+# points|+# Punkte|+# punti|+# pontos|+# punten|+# puan|+#点|+#점|+#分
++# puntos y # monedas de oro|+# points and # coins for gold|+# punts i # monedes d'or|+# points et # pièces d'or|+# Punkte und # Goldmünzen|+# punti e # monete d'oro|+# pontos e # moedas de ouro|+# punten en # gouden munten|+# puan ve # altın para|+#点と金のコイン#枚|+#점, 황금 코인 #개|+#分和#枚金币
+# puertos|# ports|# ports|# ports|# Häfen|# porti|# portos|# havens|# liman|#港|항구 #곳|#个港口
+# puerto|# port|# port|# port|# Hafen|# porto|# porto|# haven|# liman|#港|항구 #곳|#个港口
+% #/#|% #/#|% #/#|% #/#|% #/#|% #/#|% #/#|% #/#|% #/#|% #/#|% #/#|% #/#
+# a bordo|# on board|# a bord|# à bord|# an Bord|# a bordo|# a bordo|# aan boord|# gemide|乗船 #|탑승 #|船上#只
+%. # animales.|%. # animals.|%. # animals.|%. # animaux.|%. # Tiere.|%. # animali.|%. # animais.|%. # dieren.|%. # hayvan.|%。動物#匹。|%. 동물 #마리.|%。#只动物。
+% · # animales|% · # animals|% · # animals|% · # animaux|% · # Tiere|% · # animali|% · # animais|% · # dieren|% · # hayvan|% · #匹|% · #마리|% · #只动物
+Peso|Weight|Pes|Poids|Gewicht|Peso|Peso|Gewicht|Ağırlık|重さ|무게|体重
+Después|Next|Després|Ensuite|Danach|Dopo|Depois|Hierna|Sıradaki|次|다음|下一只
+Guardar|Store|Desar|Garder|Behalten|Conserva|Guardar|Bewaar|Sakla|キープ|보관|存放
+Guardar este animal para luego|Store this animal for later|Desar aquest animal per després|Garder cet animal pour plus tard|Dieses Tier für später behalten|Conserva questo animale per dopo|Guardar este animal para depois|Dit dier voor later bewaren|Bu hayvanı sonraya sakla|この動物を後のためにキープ|이 동물을 나중을 위해 보관|将此动物存放备用
+Nivel de inclinación|Tilt level|Nivell d'inclinació|Niveau d'inclinaison|Neigungsanzeige|Livello di inclinazione|Nível de inclinação|Hellingsniveau|Eğim seviyesi|傾きレベル|기울기 수준|倾斜程度
+Tortuga gigante con animales en el caparazón. Flechas para mover, Intro para soltar.|Giant turtle with animals on its shell. Arrow keys to move, Enter to drop.|Tortuga gegant amb animals a la closca. Fletxes per moure, Retorn per deixar anar.|Tortue géante avec des animaux sur la carapace. Flèches pour déplacer, Entrée pour lâcher.|Riesenschildkröte mit Tieren auf dem Panzer. Pfeiltasten zum Bewegen, Enter zum Fallenlassen.|Tartaruga gigante con animali sul guscio. Frecce per muovere, Invio per lasciare.|Tartaruga gigante com animais na carapaça. Setas para mover, Enter para largar.|Reuzenschildpad met dieren op het schild. Pijltjes om te bewegen, Enter om te laten vallen.|Kabuğunda hayvanlar olan dev kaplumbağa. Oklarla taşı, Enter ile bırak.|甲羅に動物を乗せた巨大ガメ。矢印キーで移動、Enterで落とす。|등에 동물을 태운 거대 거북. 화살표로 이동, Enter로 떨어뜨리기.|背着动物的巨型海龟。方向键移动，回车放下。
+Este navegador no puede mostrar gráficos 3D.|This browser can't show 3D graphics.|Aquest navegador no pot mostrar gràfics 3D.|Ce navigateur ne peut pas afficher la 3D.|Dieser Browser kann keine 3D-Grafik anzeigen.|Questo browser non può mostrare grafica 3D.|Este navegador não consegue mostrar gráficos 3D.|Deze browser kan geen 3D-beelden tonen.|Bu tarayıcı 3B grafik gösteremiyor.|このブラウザは3D表示に対応していません。|이 브라우저는 3D 그래픽을 표시할 수 없어요.|此浏览器无法显示3D图形。
+Gira el móvil. Se juega en vertical.|Rotate your phone. Play in portrait.|Gira el mòbil. Es juga en vertical.|Tourne ton téléphone. Le jeu est en vertical.|Dreh dein Handy. Gespielt wird hochkant.|Gira il telefono. Si gioca in verticale.|Roda o telemóvel. Joga-se na vertical.|Draai je telefoon. Je speelt rechtop.|Telefonu çevir. Oyun dikey oynanır.|スマホを縦にしてね。|폰을 세로로 돌려 주세요.|请将手机竖过来玩。
+Prueba|Practice|Prova|Essai|Probelauf|Prova|Treino|Oefenronde|Deneme|練習|연습|练习
+El de verdad|For real|El de veritat|Le vrai|Der echte|Quella vera|A sério|Het echte|Gerçeği|本番|실전|正式挑战
+Ir directo al de verdad|Skip to the real one|Anar directe al de veritat|Passer directement au vrai|Direkt zum echten Versuch|Vai subito a quella vera|Ir direto ao verdadeiro|Direct naar het echte|Doğrudan gerçeğine geç|すぐ本番へ|바로 실전으로|直接开始正式挑战
+Hacer la prueba|Do a practice run|Fer la prova|Faire l'essai|Probelauf starten|Fai la prova|Fazer o treino|Oefenronde doen|Deneme yap|練習する|연습하기|先练习
+Jugar el de verdad|Play the real one|Jugar el de veritat|Jouer le vrai|Den echten spielen|Gioca quella vera|Jogar a sério|Speel het echte|Gerçeğini oyna|本番に挑戦|실전 하기|开始正式挑战
+Seguir el de verdad|Resume the real one|Continuar el de veritat|Reprendre le vrai|Echten fortsetzen|Riprendi quella vera|Continuar a sério|Ga verder met het echte|Gerçeğine devam et|本番を続ける|실전 이어하기|继续正式挑战
+Lo dejaste a medias. Sigue donde estaba.|You left it halfway. Pick up where you were.|El vas deixar a mitges. Continua on era.|Tu l'as laissé en cours. Reprends où tu étais.|Du hast mittendrin aufgehört. Mach dort weiter.|L'hai lasciata a metà. Riprendi da dov'eri.|Ficou a meio. Continua de onde estavas.|Je stopte halverwege. Ga verder waar je was.|Yarıda bıraktın. Kaldığın yerden devam et.|途中で止まっています。続きから始めよう。|중간에 멈췄어요. 이어서 하세요.|上次中途离开，从那里继续。
+Hecha|Done|Feta|Fait|Fertig|Fatta|Feito|Klaar|Tamam|完了|완료|已完成
+Hecho|Done|Fet|Fait|Fertig|Fatto|Feito|Klaar|Tamam|完了|완료|已完成
+Hecho: # puntos|Done: # points|Fet: # punts|Fait : # points|Fertig: # Punkte|Fatto: # punti|Feito: # pontos|Klaar: # punten|Tamam: # puan|完了：#点|완료: #점|完成：#分
+Hecho: # punto|Done: # point|Fet: # punt|Fait : # point|Fertig: # Punkt|Fatto: # punto|Feito: # ponto|Klaar: # punt|Tamam: # puan|完了：#点|완료: #점|完成：#分
+Saltada|Skipped|Saltada|Passé|Übersprungen|Saltata|Saltado|Overgeslagen|Atlandı|スキップ|건너뜀|已跳过
+No cuenta|Doesn't count|No compta|Ne compte pas|Zählt nicht|Non conta|Não conta|Telt niet mee|Sayılmaz|記録なし|기록 안 됨|不计分
+Un solo intento|One try only|Un sol intent|Un seul essai|Nur ein Versuch|Un solo tentativo|Uma só tentativa|Eén poging|Tek hak|挑戦は1回だけ|기회는 한 번|仅一次机会
+# puertos · # puntos|# ports · # points|# ports · # punts|# ports · # points|# Häfen · # Punkte|# porti · # punti|# portos · # pontos|# havens · # punten|# liman · # puan|#港 · #点|항구 #곳 · #점|#港口 · #分
+# puerto · # puntos|# port · # points|# port · # punts|# port · # points|# Hafen · # Punkte|# porto · # punti|# porto · # pontos|# haven · # punten|# liman · # puan|#港 · #点|항구 #곳 · #점|#港口 · #分
+# puertos · # punto|# ports · # point|# ports · # punt|# ports · # point|# Häfen · # Punkt|# porti · # punto|# portos · # ponto|# havens · # punt|# liman · # puan|#港 · #点|항구 #곳 · #점|#港口 · #分
+Premio:|Reward:|Premi:|Prix :|Belohnung:|Premio:|Prémio:|Beloning:|Ödül:|報酬：|보상:|奖励：
+# por jugarlo y|# for playing and|# per jugar-lo i|# pour jouer et|# fürs Mitspielen und|# per giocarla e|# por jogar e|# voor het spelen en|# (oynamaya) ve|（参加で#）と|(참가 #) 및|（参与#）和
+# más por cada puerto. En la prueba salen otros animales. Sin mejoras en los puertos.|# more per port. Practice uses different animals. No upgrades at ports.|# més per cada port. A la prova surten altres animals. Sense millores als ports.|# de plus par port. L'essai a d'autres animaux. Pas d'améliorations aux ports.|# mehr pro Hafen. Im Probelauf kommen andere Tiere. Keine Upgrades in den Häfen.|# in più per ogni porto. Nella prova escono altri animali. Niente potenziamenti nei porti.|mais # por porto. No treino saem outros animais. Sem melhorias nos portos.|# extra per haven. De oefenronde heeft andere dieren. Geen upgrades in havens.|liman başına # daha. Denemede başka hayvanlar çıkar. Limanlarda geliştirme yok.|港ごとに#。練習では別の動物が出ます。港での強化なし。|항구마다 #. 연습에는 다른 동물이 나와요. 항구 강화 없음.|每个港口再得#。练习时动物不同。港口没有强化。
+# más por cada puerto. Si sales a medias, cuenta lo que lleves. Sin mejoras en los puertos.|# more per port. If you leave midway, your progress counts. No upgrades at ports.|# més per cada port. Si surts a mitges, compta el que portis. Sense millores als ports.|# de plus par port. Si tu quittes, ton score compte. Pas d'améliorations aux ports.|# mehr pro Hafen. Brichst du ab, zählt dein Stand. Keine Upgrades in den Häfen.|# in più per ogni porto. Se esci a metà, conta quello che hai. Niente potenziamenti nei porti.|mais # por porto. Se saíres a meio, conta o que tiveres. Sem melhorias nos portos.|# extra per haven. Stop je halverwege, dan telt je stand. Geen upgrades in havens.|liman başına # daha. Yarıda çıkarsan o anki sonuç sayılır. Limanlarda geliştirme yok.|港ごとに#。途中でやめるとそこまでの記録になります。港での強化なし。|항구마다 #. 중간에 나가면 그때까지 기록돼요. 항구 강화 없음.|每个港口再得#。中途退出按当前成绩计算。港口没有强化。
+Próximo reto en %.|Next challenge in %.|Proper repte en %.|Prochain défi dans %.|Nächste Aufgabe in %.|Prossima sfida tra %.|Próximo desafio em %.|Volgende uitdaging over %.|Sonraki göreve % kaldı.|次のチャレンジまで%。|다음 도전까지 %.|距下次挑战还有%。
+Compartir resultado|Share result|Compartir resultat|Partager le résultat|Ergebnis teilen|Condividi risultato|Partilhar resultado|Resultaat delen|Sonucu paylaş|結果をシェア|결과 공유|分享成绩
+Compartir|Share|Compartir|Partager|Teilen|Condividi|Partilhar|Delen|Paylaş|シェア|공유|分享
+Copiar imagen|Copy image|Copiar imatge|Copier l'image|Bild kopieren|Copia immagine|Copiar imagem|Afbeelding kopiëren|Görseli kopyala|画像をコピー|이미지 복사|复制图片
+Imagen copiada|Image copied|Imatge copiada|Image copiée|Bild kopiert|Immagine copiata|Imagem copiada|Afbeelding gekopieerd|Görsel kopyalandı|画像をコピーしました|이미지 복사됨|图片已复制
+Aquí no se puede copiar. Mantén pulsada la imagen.|Can't copy here. Press and hold the image.|Aquí no es pot copiar. Mantén premuda la imatge.|Copie impossible ici. Appuie longuement sur l'image.|Kopieren geht hier nicht. Halte das Bild gedrückt.|Qui non si può copiare. Tieni premuta l'immagine.|Aqui não dá para copiar. Mantém a imagem premida.|Kopiëren kan hier niet. Houd de afbeelding ingedrukt.|Burada kopyalanamıyor. Görsele basılı tut.|ここではコピーできません。画像を長押ししてください。|여기서는 복사할 수 없어요. 이미지를 길게 누르세요.|此处无法复制，请长按图片。
+Imagen copiada. Pégala en WhatsApp o donde quieras.|Image copied. Paste it in WhatsApp or anywhere.|Imatge copiada. Enganxa-la a WhatsApp o on vulguis.|Image copiée. Colle-la dans WhatsApp ou ailleurs.|Bild kopiert. Füge es in WhatsApp oder anderswo ein.|Immagine copiata. Incollala su WhatsApp o dove vuoi.|Imagem copiada. Cola-a no WhatsApp ou onde quiseres.|Afbeelding gekopieerd. Plak hem in WhatsApp of waar je wilt.|Görsel kopyalandı. WhatsApp'a veya istediğin yere yapıştır.|画像をコピーしました。好きなアプリに貼り付けてね。|이미지를 복사했어요. 원하는 곳에 붙여넣으세요.|图片已复制，可粘贴到任意应用。
+Imagen guardada. Ya la puedes enviar.|Image saved. Ready to send.|Imatge desada. Ja la pots enviar.|Image enregistrée. Tu peux l'envoyer.|Bild gespeichert. Du kannst es jetzt senden.|Immagine salvata. Ora puoi inviarla.|Imagem guardada. Já a podes enviar.|Afbeelding opgeslagen. Je kunt hem versturen.|Görsel kaydedildi. Artık gönderebilirsin.|画像を保存しました。送信できます。|이미지를 저장했어요. 이제 보낼 수 있어요.|图片已保存，可以发送了。
+Mantén pulsada la imagen para compartirla.|Press and hold the image to share it.|Mantén premuda la imatge per compartir-la.|Appuie longuement sur l'image pour la partager.|Halte das Bild gedrückt, um es zu teilen.|Tieni premuta l'immagine per condividerla.|Mantém a imagem premida para a partilhar.|Houd de afbeelding ingedrukt om te delen.|Paylaşmak için görsele basılı tut.|画像を長押ししてシェア。|이미지를 길게 눌러 공유하세요.|长按图片即可分享。
+Empieza tu racha|Start your streak|Comença la teva ratxa|Lance ta série|Starte deine Serie|Inizia la tua serie|Começa a tua série|Begin je reeks|Serini başlat|連続記録を始めよう|연속 기록 시작|开始连续挑战
+Racha de # día|#-day streak|Ratxa de # dia|Série de # jour|# Tag in Folge|Serie di # giorno|Série de # dia|Reeks van # dag|# günlük seri|#日連続|#일 연속|连续#天
+Racha de # días|#-day streak|Ratxa de # dies|Série de # jours|# Tage in Folge|Serie di # giorni|Série de # dias|Reeks van # dagen|# günlük seri|#日連続|#일 연속|连续#天
+Falta # día para|# day until|Falta # dia per|Encore # jour pour|Noch # Tag bis|Manca # giorno a|Falta # dia para|Nog # dag tot|# gün sonra|あと#日で|#일 후|再过#天获得
+Faltan # días para|# days until|Falten # dies per|Encore # jours pour|Noch # Tage bis|Mancano # giorni a|Faltam # dias para|Nog # dagen tot|# gün sonra|あと#日で|#일 후|再过#天获得
+¡Eres una leyenda!|You're a legend!|Ets una llegenda!|Tu es une légende !|Du bist eine Legende!|Sei una leggenda!|És uma lenda!|Je bent een legende!|Sen bir efsanesin!|あなたは伝説だ！|당신은 전설!|你是传奇！
+Defensa|Defense|Defensa|Défense|Schutz|Difesa|Defesa|Verdediging|Savunma|防御|방어|防御
+Monedas|Coins|Monedes|Pièces|Münzen|Monete|Moedas|Munten|Para|コイン|코인|金币
+Experiencia|Experience|Experiència|Expérience|Erfahrung|Esperienza|Experiência|Ervaring|Deneyim|経験値|경험치|经验
+Color raro|Rare color|Color rar|Couleur rare|Rare Farbe|Colore raro|Cor rara|Zeldzaam|Nadir renk|レアカラー|희귀 색|稀有颜色
+Puntos|Points|Punts|Points|Punkte|Punti|Pontos|Punten|Puan|得点|점수|得分
+Viaje|Travel|Viatge|Voyage|Reise|Viaggio|Viagem|Reis|Yolculuk|旅|여행|旅程
+Rara|Rare|Rara|Rare|Selten|Rara|Rara|Zeldzaam|Nadir|レア|희귀|稀有
+Antes de zarpar|Before you sail|Abans de salpar|Avant de partir|Vor der Abfahrt|Prima di salpare|Antes de zarpar|Voor vertrek|Yola çıkmadan|出航の前に|출항 전에|出航之前
+¡Puerto #!|Port #!|Port #!|Port # !|Hafen #!|Porto #!|Porto #!|Haven #!|Liman #!|第#の港！|항구 #!|第#个港口！
+Llevas|You have|Portes|Tu as|Du hast|Hai|Tens|Je hebt|Sende var|所持|보유|已有
+Cambiar cartas|Swap cards|Canviar cartes|Changer les cartes|Karten tauschen|Cambia carte|Trocar cartas|Andere kaarten|Kartları değiştir|カードを引き直す|카드 바꾸기|更换卡牌
+Cambiar cartas gratis|Swap cards free|Canviar cartes gratis|Changer gratuitement|Karten gratis tauschen|Cambia carte gratis|Trocar cartas grátis|Gratis andere kaarten|Kartları ücretsiz değiştir|無料で引き直す|무료로 카드 바꾸기|免费更换卡牌
+Ahora viene|Next up|Ara ve|Prochaine étape :|Jetzt kommt|Ora arriva|A seguir|Nu volgt|Sırada|次は|다음은|接下来
+Sales a|You set off to|Surts cap a|Départ pour|Los geht's nach|Parti verso|Partes para|Je vertrekt naar|Hedef|行き先は|출발지는|前往
+Primera partida del día|First game of the day|Primera partida del dia|Première partie du jour|Erstes Spiel des Tages|Prima partita del giorno|Primeira partida do dia|Eerste spel van de dag|Günün ilk oyunu|今日の初プレイ|오늘의 첫 게임|今日首局
+Arrastra y suelta|Drag and drop|Arrossega i deixa anar|Glisse et lâche|Ziehen und loslassen|Trascina e rilascia|Arrasta e larga|Sleep en laat los|Sürükle ve bırak|ドラッグして落とそう|끌어다 놓기|拖动并放下
+Llega al puerto con todos a bordo|Reach port with everyone on board|Arriba al port amb tothom a bord|Atteins le port avec tout le monde|Bring alle an Bord in den Hafen|Arriva in porto con tutti a bordo|Chega ao porto com todos a bordo|Bereik de haven met iedereen aan boord|Herkesle birlikte limana ulaş|みんなを乗せて港へ行こう|모두 태우고 항구로 가세요|带着所有动物抵达港口
+Prueba: no cuenta. %|Practice: doesn't count. %|Prova: no compta. %|Essai : ne compte pas. %|Probelauf: zählt nicht. %|Prova: non conta. %|Treino: não conta. %|Oefenronde: telt niet. %|Deneme: sayılmaz. %|練習：記録されません。%|연습: 기록되지 않아요. %|练习：不计分。%
+Este es el bueno. %|This is the real one. %|Aquest és el bo. %|C'est le vrai. %|Jetzt gilt's. %|Questa è quella vera. %|Agora é a sério. %|Dit is het echte. %|Bu gerçeği. %|これが本番。%|이번이 실전이에요. %|这次是正式的。%
+¡A puerto!|To port!|A port!|Au port !|In den Hafen!|In porto!|Ao porto!|Naar de haven!|Limana!|港へ！|항구로!|进港！
+Prueba, no cuenta|Practice, doesn't count|Prova, no compta|Essai, ne compte pas|Probelauf, zählt nicht|Prova, non conta|Treino, não conta|Oefenronde, telt niet|Deneme, sayılmaz|練習（記録なし）|연습, 기록 안 됨|练习，不计分
+% de oro|Golden %|% d'or|% doré|Gold-%|% d'oro|% de ouro|Gouden %|Altın %|金の%|황금 %|金色%
+Llévalo a puerto: +# monedas|Bring it to port: +# coins|Porta'l a port: +# monedes|Amène-le au port : +# pièces|Bring es in den Hafen: +# Münzen|Portalo in porto: +# monete|Leva-o ao porto: +# moedas|Breng het naar de haven: +# munten|Limana götür: +# para|港へ運ぶと+#コイン|항구로 데려가면 코인 +#|带到港口：+#金币
+Era la prueba. Ahora va el de verdad.|That was practice. Now the real one.|Era la prova. Ara va el de veritat.|C'était l'essai. Place au vrai.|Das war der Probelauf. Jetzt gilt's.|Era la prova. Ora tocca a quella vera.|Era o treino. Agora é a sério.|Dat was oefenen. Nu het echte.|Bu denemeydi. Şimdi gerçeği.|練習はここまで。次は本番。|연습이었어요. 이제 실전이에요.|刚才是练习，现在来真的。
+Premio del reto|Challenge reward|Premi del repte|Prix du défi|Belohnung|Premio della sfida|Prémio do desafio|Beloning|Görev ödülü|チャレンジ報酬|도전 보상|挑战奖励
+Premio del reto:|Challenge reward:|Premi del repte:|Prix du défi :|Belohnung:|Premio della sfida:|Prémio do desafio:|Beloning:|Görev ödülü:|チャレンジ報酬：|도전 보상:|挑战奖励：
+Reto de hoy terminado|Today's challenge done|Repte d'avui acabat|Défi du jour terminé|Heutige Aufgabe geschafft|Sfida di oggi finita|Desafio de hoje terminado|Uitdaging van vandaag klaar|Bugünün görevi bitti|今日のチャレンジ終了|오늘의 도전 완료|今日挑战已完成
+Otra partida|Play again|Una altra partida|Rejouer|Noch ein Spiel|Gioca ancora|Jogar outra vez|Nog een spel|Bir oyun daha|もう一度|한 판 더|再来一局
+¡Nuevo récord!|New best!|Nou rècord!|Nouveau record !|Neuer Rekord!|Nuovo record!|Novo recorde!|Nieuw record!|Yeni rekor!|新記録！|신기록!|新纪录！
+¡Todos al agua!|Everyone overboard!|Tots a l'aigua!|Tous à l'eau !|Alle ins Wasser!|Tutti in acqua!|Todos à água!|Iedereen overboord!|Herkes suya!|みんなドボン！|모두 풍덩!|全都落水了！
+Has llegado a un puerto.|You reached one port.|Has arribat a un port.|Tu as atteint un port.|Du hast einen Hafen erreicht.|Sei arrivato a un porto.|Chegaste a um porto.|Je hebt één haven bereikt.|Bir limana ulaştın.|1つの港に着いた。|항구 한 곳에 도착했어요.|你到达了一个港口。
+Has llegado a # puertos.|You reached # ports.|Has arribat a # ports.|Tu as atteint # ports.|Du hast # Häfen erreicht.|Sei arrivato a # porti.|Chegaste a # portos.|Je hebt # havens bereikt.|# limana ulaştın.|#つの港に着いた。|항구 #곳에 도착했어요.|你到达了#个港口。
+Sin llegar a puerto.|No port reached.|Sense arribar a port.|Aucun port atteint.|Kein Hafen erreicht.|Nessun porto raggiunto.|Sem chegar ao porto.|Geen haven bereikt.|Limana ulaşılamadı.|港に着けなかった。|항구에 도착하지 못했어요.|没有到达港口。
+Has subido # animal.|You boarded # animal.|Has pujat # animal.|Tu as embarqué # animal.|Du hast # Tier an Bord geholt.|Hai imbarcato # animale.|Embarcaste # animal.|Je nam # dier aan boord.|# hayvan bindirdin.|#匹乗せた。|동물 #마리를 태웠어요.|你让#只动物上了船。
+Has subido # animales.|You boarded # animals.|Has pujat # animals.|Tu as embarqué # animaux.|Du hast # Tiere an Bord geholt.|Hai imbarcato # animali.|Embarcaste # animais.|Je nam # dieren aan boord.|# hayvan bindirdin.|#匹乗せた。|동물 #마리를 태웠어요.|你让#只动物上了船。
+¡Te han faltado # para el récord!|Just # short of your best!|T'han faltat # per al rècord!|À # du record !|Nur # bis zum Rekord!|Ti sono mancati # per il record!|Faltaram-te # para o recorde!|Nog maar # tot je record!|Rekora # kaldı!|記録まであと#！|신기록까지 #점 부족!|离最佳只差#！
+¡Te ha faltado # para el récord!|Just # short of your best!|T'ha faltat # per al rècord!|À # du record !|Nur # bis zum Rekord!|Ti è mancato # per il record!|Faltou-te # para o recorde!|Nog maar # tot je record!|Rekora # kaldı!|記録まであと#！|신기록까지 #점 부족!|离最佳只差#！
+Tu mejor marca: #.|Your best: #.|La teva millor marca: #.|Ton record : #.|Deine Bestmarke: #.|Il tuo record: #.|O teu recorde: #.|Jouw record: #.|En iyi skorun: #.|自己ベスト：#。|최고 기록: #.|你的最佳：#。
+Rescatar a la tortuga|Rescue the turtle|Rescatar la tortuga|Sauver la tortue|Schildkröte retten|Salva la tartaruga|Resgatar a tartaruga|Red de schildpad|Kaplumbağayı kurtar|カメを助ける|거북 구하기|营救海龟
+Con un anuncio. Una vez por partida.|With an ad. Once per game.|Amb un anunci. Un cop per partida.|Avec une pub. Une fois par partie.|Mit Werbung. Einmal pro Spiel.|Con un annuncio. Una volta a partita.|Com um anúncio. Uma vez por partida.|Met een advertentie. Eén keer per spel.|Reklamla. Oyun başına bir kez.|広告を見て。1ゲーム1回。|광고 보기. 한 판에 한 번.|观看广告。每局一次。
+Una vez por partida.|Once per game.|Un cop per partida.|Une fois par partie.|Einmal pro Spiel.|Una volta a partita.|Uma vez por partida.|Eén keer per spel.|Oyun başına bir kez.|1ゲーム1回。|한 판에 한 번.|每局一次。
+¿Terminar el reto?|End the challenge?|Acabar el repte?|Terminer le défi ?|Aufgabe beenden?|Terminare la sfida?|Terminar o desafio?|Uitdaging stoppen?|Görevi bitir?|チャレンジを終える？|도전을 끝낼까요?|结束挑战？
+Toca otra vez y cuenta lo que llevas|Tap again and your progress counts|Toca un altre cop i compta el que portes|Touche encore : ton score compte|Nochmal tippen, dein Stand zählt|Tocca di nuovo e conta quello che hai|Toca outra vez e conta o que tens|Tik nog eens en je stand telt|Tekrar dokun, mevcut sonuç sayılır|もう一度タップで今の記録に|다시 누르면 현재 기록으로 끝나요|再点一次，按当前成绩计算
+¡Tortuga rescatada!|Turtle rescued!|Tortuga rescatada!|Tortue sauvée !|Schildkröte gerettet!|Tartaruga salvata!|Tartaruga resgatada!|Schildpad gered!|Kaplumbağa kurtuldu!|カメを助けた！|거북을 구했어요!|海龟获救！
+¡Ancla!|Anchor!|Àncora!|Ancre !|Anker!|Ancora!|Âncora!|Anker!|Çapa!|いかり！|닻!|船锚！
+Te has salvado del vuelco|Saved from capsizing|T'has salvat de la bolcada|Sauvé du naufrage|Vor dem Kentern gerettet|Ti sei salvato dal ribaltamento|Salvaste-te de virar|Gered van kapseizen|Devrilmekten kurtuldun|転覆をまぬがれた|뒤집힘을 피했어요|避免了翻覆
+¡Por los pelos! +#|Close call! +#|Pels pèls! +#|De justesse ! +#|Haarscharf! +#|Per un pelo! +#|Por um triz! +#|Op het nippertje! +#|Kıl payı! +#|間一髪！+#|아슬아슬! +#|好险！+#
+¡Combo x#! +#|Combo x#! +#|Combo x#! +#|Combo x# ! +#|Combo x#! +#|Combo x#! +#|Combo x#! +#|Combo x#! +#|Kombo x#! +#|コンボx#！+#|콤보 x#! +#|连击x#！+#
+¡Trío!|Trio!|Trio!|Trio !|Trio!|Trio!|Trio!|Trio!|Üçlü!|トリオ！|트리오!|三连！
+¡Racha x#!|Streak x#!|Ratxa x#!|Série x# !|Serie x#!|Serie x#!|Série x#!|Reeks x#!|Seri x#!|連続x#！|연속 x#!|连续x#！
+Puntos multiplicados|Points multiplied|Punts multiplicats|Points multipliés|Punkte vervielfacht|Punti moltiplicati|Pontos multiplicados|Punten vermenigvuldigd|Puanlar katlandı|得点アップ|점수 배수 적용|得分加倍
+Ahora compensa|Now balance it|Ara compensa|Équilibre maintenant|Jetzt ausgleichen|Ora bilancia|Agora equilibra|Breng nu in balans|Şimdi dengele|次はバランスをとろう|이제 균형을 맞춰요|现在来平衡一下
+Suelta el siguiente en el lado contrario|Drop the next one on the opposite side|Deixa anar el següent al costat contrari|Lâche le suivant du côté opposé|Setz das nächste auf die andere Seite|Lascia il prossimo sul lato opposto|Larga o próximo do lado oposto|Zet de volgende aan de andere kant|Sonrakini karşı tarafa bırak|次は反対側に落とそう|다음은 반대쪽에 놓으세요|把下一只放到对面
+Junta tres iguales|Match three alike|Ajunta'n tres d'iguals|Réunis-en trois pareils|Bring drei gleiche zusammen|Unisci tre uguali|Junta três iguais|Breng er drie gelijke samen|Üç aynı hayvanı birleştir|同じ動物を3匹そろえよう|같은 동물 셋을 모아요|集齐三只相同的
+Se van volando y dan más puntos|They fly off and give more points|Se'n van volant i donen més punts|Ils s'envolent et rapportent plus de points|Sie fliegen davon und geben mehr Punkte|Volano via e danno più punti|Saem a voar e dão mais pontos|Ze vliegen weg en geven meer punten|Uçup giderler ve daha çok puan verirler|飛んでいって得点アップ|날아가면서 점수를 더 줘요|它们会飞走并带来更多分数
+Llena la tortuga|Fill up the turtle|Omple la tortuga|Remplis la tortue|Mach die Schildkröte voll|Riempi la tartaruga|Enche a tartaruga|Vul de schildpad|Kaplumbağayı doldur|カメをいっぱいにしよう|거북을 가득 채워요|装满海龟
+Cuantos más lleves a puerto, más estrellas|The more you bring to port, the more stars|Com més en portis a port, més estrelles|Plus tu en amènes au port, plus tu as d'étoiles|Je mehr im Hafen ankommen, desto mehr Sterne|Più ne porti in porto, più stelle ottieni|Quantos mais levares ao porto, mais estrelas|Hoe meer je naar de haven brengt, hoe meer sterren|Limana ne kadar çok götürürsen o kadar yıldız|多く運ぶほど星が増える|많이 데려갈수록 별이 늘어요|带到港口的越多，星星越多
+Va a temblar|It's about to shake|Tremolarà|Ça va trembler|Gleich bebt es|Sta per tremare|Vai tremer|Het gaat beven|Sarsılacak|揺れるぞ|흔들릴 거예요|要震动了
+Todos se moverán cuando sueltes|Everyone will move when you drop|Tots es mouran quan deixis anar|Tout le monde bougera quand tu lâcheras|Alle bewegen sich, wenn du loslässt|Tutti si muoveranno quando rilasci|Todos se vão mexer quando largares|Iedereen beweegt als je loslaat|Bırakınca herkes kayacak|落とすとみんな動く|놓으면 모두 움직여요|放下时大家都会移动
+La marea va a la derecha|The tide pulls right|La marea va cap a la dreta|La marée va à droite|Die Flut zieht nach rechts|La marea va a destra|A maré vai para a direita|Het tij trekt naar rechts|Gelgit sağa çekiyor|潮は右へ|조류가 오른쪽으로|潮水向右
+La marea va a la izquierda|The tide pulls left|La marea va cap a l'esquerra|La marée va à gauche|Die Flut zieht nach links|La marea va a sinistra|A maré vai para a esquerda|Het tij trekt naar links|Gelgit sola çekiyor|潮は左へ|조류가 왼쪽으로|潮水向左
+¡Viento!|Wind!|Vent!|Du vent !|Wind!|Vento!|Vento!|Wind!|Rüzgâr!|風だ！|바람!|起风了！
+Nuevo: %|New: %|Nou: %|Nouveau : %|Neu: %|Nuovo: %|Novo: %|Nieuw: %|Yeni: %|新登場：%|새 동물: %|新动物：%
+# de #|# of #|# de #|# sur #|# von #|# su #|# de #|# van #|#/#|#/#|#/#|#/#
+# de # estrellas|# of # stars|# de # estrelles|# étoiles sur #|# von # Sternen|# stelle su #|# de # estrelas|# van # sterren|#/# yıldız|星#/#|별 #/#|#/#颗星
+Llega a puerto|Reach the port|Arriba a port|Atteins le port|Erreiche den Hafen|Arriva in porto|Chega ao porto|Bereik de haven|Limana ulaş|港に着く|항구 도착|到达港口
+Llega con # a bordo|Arrive with # on board|Arriba amb # a bord|Arrive avec # à bord|Komm mit # an Bord an|Arriva con # a bordo|Chega com # a bordo|Kom aan met # aan boord|# hayvanla ulaş|#匹乗せて着く|#마리 태우고 도착|带#只抵达
+Con # estrellas|With # stars|Amb # estrelles|Avec # étoiles|Mit # Sternen|Con # stelle|Com # estrelas|Met # sterren|# yıldızla|星#個で|별 #개로|集齐#颗星
+Ya es tuya. Póntela en la tienda.|It's yours. Wear it from the shop.|Ja és teva. Posa-te-la a la botiga.|Elle est à toi. Équipe-la en boutique.|Sie gehört dir. Leg sie im Shop an.|È tua. Indossala dal negozio.|Já é tua. Usa-a na loja.|Hij is van jou. Zet hem op in de winkel.|Artık senin. Mağazadan tak.|入手済み。ショップで着けよう。|획득 완료. 상점에서 착용하세요.|已归你所有，可在商店使用。
+Puerto: %|Port: %|Port: %|Port : %|Hafen: %|Porto: %|Porto: %|Haven: %|Liman: %|港：%|항구: %|港口：%
+Postal de %|Postcard: %|Postal: %|Carte postale : %|Postkarte: %|Cartolina: %|Postal: %|Ansichtkaart: %|Kartpostal: %|絵はがき：%|엽서: %|明信片：%
+¡Postal nueva!|New postcard!|Postal nova!|Nouvelle carte postale !|Neue Postkarte!|Nuova cartolina!|Postal novo!|Nieuwe ansichtkaart!|Yeni kartpostal!|新しい絵はがき！|새 엽서!|新明信片！
+¡Postal mejorada!|Postcard improved!|Postal millorada!|Carte améliorée !|Postkarte verbessert!|Cartolina migliorata!|Postal melhorado!|Ansichtkaart verbeterd!|Kartpostal gelişti!|絵はがきアップ！|엽서 업그레이드!|明信片升级！
+Con # a bordo, otra estrella. Has traído #.|Bring # for another star. You brought #.|Amb # a bord, una altra estrella. N'has portat #.|# à bord pour une étoile de plus. Tu en as amené #.|Mit # an Bord gibt's noch einen Stern. Diesmal: #.|Con # a bordo, un'altra stella. Ne hai portati #.|Com # a bordo, mais uma estrela. Trouxeste #.|Met # aan boord nog een ster. Jij bracht er #.|# hayvanla bir yıldız daha. Sen # getirdin.|#匹で星がもう1つ。今回は#匹。|#마리면 별 하나 더. 이번엔 #마리.|带#只可再得一颗星。这次带了#只。
+Completa. ¡Perfecto!|Complete. Perfect!|Completa. Perfecte!|Complète. Parfait !|Komplett. Perfekt!|Completa. Perfetto!|Completo. Perfeito!|Compleet. Perfect!|Tamamlandı. Harika!|コンプリート。完璧！|완성. 완벽해요!|已完成，完美！
+¡Has ganado: %!|You won: %!|Has guanyat: %!|Tu gagnes : % !|Gewonnen: %!|Hai vinto: %!|Ganhaste: %!|Je wint: %!|Kazandın: %!|獲得：%！|획득: %!|获得：%！
+Sin anuncios: rescatas y duplicas monedas con un toque|No ads: rescue and double coins with one tap|Sense anuncis: rescates i dupliques monedes amb un toc|Sans pub : sauve et double tes pièces d'un geste|Keine Werbung: retten und Münzen verdoppeln mit einem Tipp|Niente annunci: salva e raddoppia con un tocco|Sem anúncios: resgata e duplica moedas com um toque|Geen advertenties: redden en verdubbelen met één tik|Reklamsız: tek dokunuşla kurtar ve ikiye katla|広告なし：ワンタップで救助と2倍|광고 없이 한 번에 구조와 코인 두 배|无广告：一键营救和翻倍金币
+Cofres siempre con el doble de monedas y experiencia|Chests always give double coins and experience|Cofres sempre amb el doble de monedes i experiència|Coffres : toujours deux fois plus de pièces et d'expérience|Truhen immer mit doppelt Münzen und Erfahrung|Forzieri sempre con monete ed esperienza doppie|Baús sempre com o dobro de moedas e experiência|Kisten geven altijd dubbele munten en ervaring|Sandıklar hep iki kat para ve deneyim verir|宝箱のコインと経験値がいつも2倍|상자의 코인과 경험치가 항상 두 배|宝箱金币和经验永远双倍
+Un cambio de cartas gratis en cada puerto|One free card swap at every port|Un canvi de cartes gratis a cada port|Un changement de cartes gratuit à chaque port|Ein kostenloser Kartentausch pro Hafen|Un cambio di carte gratis in ogni porto|Uma troca de cartas grátis em cada porto|Eén gratis kaartwissel in elke haven|Her limanda bir ücretsiz kart değişimi|港ごとに1回無料で引き直し|항구마다 무료 카드 교체 1회|每个港口免费更换一次卡牌
+Concha Real, exclusiva|Exclusive Royal shell|Closca Reial, exclusiva|Carapace Royale exclusive|Exklusiver Royal-Panzer|Guscio Reale esclusivo|Carapaça Real exclusiva|Exclusief Koninklijk schild|Özel Kraliyet kabuğu|限定ロイヤル甲羅|전용 로열 등딱지|专属皇家龟壳
+Restaurar compras|Restore purchases|Restaurar compres|Restaurer les achats|Käufe wiederherstellen|Ripristina acquisti|Restaurar compras|Aankopen herstellen|Satın almaları geri yükle|購入を復元|구매 복원|恢复购买
+Tu cofre está listo|Your chest is ready|El teu cofre està a punt|Ton coffre est prêt|Deine Truhe ist bereit|Il tuo forziere è pronto|O teu baú está pronto|Je kist staat klaar|Sandığın hazır|宝箱が開けられるよ|상자가 준비됐어요|宝箱已就绪
+Ábrelo gratis. Puede salir un color raro.|Open it free. It might hold a rare color.|Obre'l gratis. Pot sortir un color rar.|Ouvre-le gratuitement. Une couleur rare t'attend peut-être.|Gratis öffnen. Vielleicht steckt eine seltene Farbe drin.|Aprilo gratis. Potrebbe esserci un colore raro.|Abre grátis. Pode sair uma cor rara.|Open hem gratis. Misschien zit er een zeldzame kleur in.|Ücretsiz aç. Nadir bir renk çıkabilir.|無料で開けよう。レアカラーが出るかも。|무료로 열어 보세요. 희귀 색이 나올 수도 있어요.|免费打开，也许会有稀有颜色。
+No pierdas tu racha|Don't lose your streak|No perdis la teva ratxa|Ne perds pas ta série|Verlier deine Serie nicht|Non perdere la tua serie|Não percas a tua série|Raak je reeks niet kwijt|Serini kaybetme|連続記録を守ろう|연속 기록을 지켜요|别断了连续记录
+El reto de hoy te espera.|Today's challenge is waiting.|El repte d'avui t'espera.|Le défi du jour t'attend.|Die heutige Aufgabe wartet.|La sfida di oggi ti aspetta.|O desafio de hoje espera por ti.|De uitdaging van vandaag wacht op je.|Bugünün görevi seni bekliyor.|今日のチャレンジが待ってるよ。|오늘의 도전이 기다려요.|今天的挑战在等你。
+Opciones de privacidad|Privacy options|Opcions de privacitat|Options de confidentialité|Datenschutzoptionen|Opzioni privacy|Opções de privacidade|Privacyopties|Gizlilik seçenekleri|プライバシー設定|개인정보 옵션|隐私选项
