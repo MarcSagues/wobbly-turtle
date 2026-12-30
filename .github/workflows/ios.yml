@@ -13,6 +13,11 @@ on:
         type: choice
         options: [compilar, preparar, testflight]
         default: compilar
+      mac:
+        description: 'Tipo de Mac (cambia si GitHub no tiene libres)'
+        type: choice
+        options: [macos-latest, macos-26, macos-26-intel]
+        default: macos-latest
       version:
         description: 'Versión (vacío = la del proyecto)'
         default: ''
@@ -20,7 +25,7 @@ on:
 permissions:
   contents: read
 
-concurrency: ios
+concurrency: ios-${{ inputs.modo }}-${{ inputs.mac }}
 
 env:
   APPSTORE_API_KEY_ID: ${{ secrets.APPSTORE_API_KEY_ID }}
@@ -39,7 +44,7 @@ jobs:
 
   build:
     if: inputs.modo != 'preparar'
-    runs-on: macos-latest
+    runs-on: ${{ inputs.mac }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
