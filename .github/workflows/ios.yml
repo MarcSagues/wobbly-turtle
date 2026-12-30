@@ -17,7 +17,7 @@ on:
         description: 'Tipo de Mac (cambia si GitHub no tiene libres)'
         type: choice
         options: [macos-latest, macos-26, macos-26-intel]
-        default: macos-latest
+        default: macos-26-intel
       version:
         description: 'Versión (vacío = la del proyecto)'
         default: ''
