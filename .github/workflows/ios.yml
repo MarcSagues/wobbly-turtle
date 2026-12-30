@@ -45,7 +45,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node scripts/apple.mjs preparar
+      - name: Revisar el certificado
+        env:
+          CERT: ${{ secrets.IOS_DIST_CERTIFICATE_BASE64 }}
+          CLAVE: ${{ secrets.IOS_DIST_CERTIFICATE_PASSWORD }}
+          EQUIPO: ${{ secrets.APPLE_TEAM_ID }}
+        run: bash scripts/revisa-cert.sh
+      - if: always()
+        run: node scripts/apple.mjs preparar
 
   build:
     if: inputs.modo != 'preparar'

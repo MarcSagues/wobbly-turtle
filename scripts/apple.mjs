@@ -4,10 +4,17 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 
 const cfg = JSON.parse(fs.readFileSync('app.config.json', 'utf8'));
-const { APPSTORE_API_KEY_ID: kid, APPSTORE_API_ISSUER_ID: iss, APPSTORE_API_KEY_BASE64: k64 } = process.env;
+const [kid, iss, k64] = ['APPSTORE_API_KEY_ID', 'APPSTORE_API_ISSUER_ID', 'APPSTORE_API_KEY_BASE64'].map(n => (process.env[n] ?? '').trim());
 for (const [n, v] of Object.entries({ APPSTORE_API_KEY_ID: kid, APPSTORE_API_ISSUER_ID: iss, APPSTORE_API_KEY_BASE64: k64 })) {
   if (!v) { console.error('Falta el secreto ' + n); process.exit(1); }
 }
+// Avisos de formato: nunca escriben el valor de un secreto, porque los registros pueden ser públicos
+if (!/^[A-Z0-9]{10}$/.test(kid)) console.error('REVISA APPSTORE_API_KEY_ID: deben ser 10 letras mayúsculas y números.');
+if (!/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(iss)) console.error('REVISA APPSTORE_API_ISSUER_ID: debe tener la forma xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.');
+try {
+  const k = crypto.createPrivateKey(Buffer.from(k64, 'base64').toString('utf8'));
+  if (k.asymmetricKeyDetails?.namedCurve !== 'prime256v1') throw 0;
+} catch { console.error('REVISA APPSTORE_API_KEY_BASE64: no es un archivo .p8 en base64.'); process.exit(1); }
 const b64 = v => Buffer.from(JSON.stringify(v)).toString('base64url');
 function token() {
   const t = Math.floor(Date.now() / 1000);
@@ -22,6 +29,7 @@ async function api(method, path, body) {
   const j = await r.json();
   if (r.ok) return j;
   const d = (j.errors ?? []).map(e => e.title + ': ' + e.detail).join(' | ');
+  if (r.status === 401) throw new Error('Apple no reconoce la clave (401). El .p8, el ID de clave y el Issuer ID no son del mismo juego, la clave está revocada, o el .p8 no es de la API de App Store Connect.');
   throw new Error(`Apple ${r.status} ${method} ${path.split('?')[0]}: ${d}` + (r.status === 403
     ? '\nLa clave no puede gestionar certificados y perfiles. Usa una clave con rol Admin, o crea el perfil a mano y guárdalo en IOS_PROVISIONING_PROFILE_BASE64.' : ''));
 }
