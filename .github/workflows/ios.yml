@@ -18,6 +18,11 @@ on:
         type: choice
         options: [macos-latest, macos-26, macos-26-intel]
         default: macos-26-intel
+      anuncios:
+        description: 'Anuncios (reales solo en la versión que irá a la App Store)'
+        type: choice
+        options: [prueba, reales]
+        default: prueba
       version:
         description: 'Versión (vacío = la del proyecto)'
         default: ''
@@ -61,6 +66,8 @@ jobs:
         with: { node-version: 22, cache: npm }
 
       - name: Preparar la app
+        env:
+          ANUNCIOS: ${{ inputs.anuncios }}
         run: |
           npm ci
           npm run sync

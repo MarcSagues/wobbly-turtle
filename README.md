@@ -21,7 +21,8 @@ Todo se lanza en GitHub: **Actions > iOS > Run workflow**.
 5. `testflight`: firma y sube. Aparece en TestFlight cuando Apple la procesa.
 
 ## Antes de la App Store
-- `app.config.json`: los anuncios son los de PRUEBA de Google. Poner los de AdMob.
+- Mensaje de consentimiento (RGPD) para Wobbly Turtle en AdMob > Privacidad y mensajes; sin él no salen anuncios reales en Europa.
+- Lanzar `testflight` con **anuncios: reales** solo para la versión que se envía a revisión; las demás, con los de prueba.
 - Crear en App Store Connect la compra no consumible `com.marcsagues.wobblyturtle.premium`.
 - Política de privacidad con su enlace (`politicaPrivacidad`).
 - Completar `SKAdNetworkItems` en Info.plist con la lista de AdMob.

@@ -43,7 +43,8 @@ const cargaAd = () => (adCarga ??= AdMob.prepareRewardVideoAd({ adId: C.admobRec
   .finally(() => { adCarga = null; }));
 // consentimiento (obligatorio en Europa), permiso de seguimiento de Apple y arranque, en ese orden
 const iniciaAds = () => (adInicio ??= (async () => {
-  let info = await AdMob.requestConsentInfo();
+  // con anuncios de prueba se puede seguir aunque el mensaje de consentimiento aún no esté creado en AdMob
+  let info = await AdMob.requestConsentInfo().catch(e => { if (C.prueba) return { canRequestAds: true }; throw e; });
   if (info.status === 'REQUIRED' && info.isConsentFormAvailable) info = await AdMob.showConsentForm();
   privacidad = info.privacyOptionsRequirementStatus === 'REQUIRED';
   if (privacidad) APP.privacidad = () => callado(AdMob.showPrivacyOptionsForm());

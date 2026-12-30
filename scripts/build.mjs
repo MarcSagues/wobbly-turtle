@@ -5,6 +5,9 @@ import { build } from 'esbuild';
 const falso = !!process.env.FALSO, out = falso ? 'www-prueba' : 'www';
 const cfg = JSON.parse(readFileSync('app.config.json', 'utf8'));
 delete cfg._ayuda;
+cfg.prueba = process.env.ANUNCIOS !== 'reales';
+if (cfg.prueba) cfg.admobRecompensa = cfg.admobRecompensaPrueba;
+delete cfg.admobRecompensaPrueba;
 rmSync(out, { recursive: true, force: true });
 cpSync('www-src', out, { recursive: true });
 let h = readFileSync(out + '/index.html', 'utf8');
@@ -17,4 +20,4 @@ await build({
   plugins: falso ? [{ name: 'falso', setup: b => b.onResolve({ filter: /^@cap/ }, () => ({ path: process.cwd() + '/pruebas/falso.js' })) }] : [],
   define: { __CONFIG__: JSON.stringify(cfg), __SCRIPTS__: JSON.stringify(s) },
 });
-console.log(out, 'lista con', s.length, 'scripts');
+console.log(out, 'lista con', s.length, 'scripts, anuncios', cfg.prueba ? 'de prueba' : 'REALES');
